@@ -1,6 +1,13 @@
 
 Changelog RSS：https://www.agrreader.com/rss/changelog.xml
 
+## 2.0.4(2026.11.29)
+- Added AI model fetching, autocomplete, and dropdown selection in AI Settings.
+- Redesigned the Pro page with categorized feature cards and a cleaner account status bar.
+- Fixed slow or unreachable feeds blocking other feeds from syncing.
+- Fixed raw encoded symbols appearing in feed and article titles from Feedly and other services.
+
+
 ## 2.0.3(2026.10.31)
 - AI Sync Highlights: Automatically extract key topics from freshly synced articles, with weekly free trial for non-Pro users.
 - Cache Management: Easily clear temporary files and image caches in Settings to free up storage.

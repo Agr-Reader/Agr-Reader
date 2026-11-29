@@ -5,8 +5,26 @@
     <link>https://agrreader.com/</link>
     <description>Agr Reader release notes and updates.</description>
     <language>en-US</language>
-    <lastBuildDate>Sat, 31 Oct 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://www.agrreader.com/rss/changelog.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2.0.4 (2026.11.29)</title>
+      <link>https://www.agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#2.0.4</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<ul>
+<li>Added AI model fetching, autocomplete, and dropdown selection in AI Settings.</li>
+<li>Redesigned the Pro page with categorized feature cards and a cleaner account status bar.</li>
+<li>Fixed slow or unreachable feeds blocking other feeds from syncing.</li>
+<li>Fixed raw encoded symbols appearing in feed and article titles from Feedly and other services.</li>
+</ul>]]></description>
+      <content:encoded><![CDATA[<ul>
+<li>Added AI model fetching, autocomplete, and dropdown selection in AI Settings.</li>
+<li>Redesigned the Pro page with categorized feature cards and a cleaner account status bar.</li>
+<li>Fixed slow or unreachable feeds blocking other feeds from syncing.</li>
+<li>Fixed raw encoded symbols appearing in feed and article titles from Feedly and other services.</li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>2.0.3 (2026.10.31)</title>
       <link>https://www.agrreader.com/rss/changelog.xml</link>
@@ -1247,40 +1265,6 @@
 <li>opt: 阅读页图片预览体验优化，优化手势操作，增加点击图片退出预览</li>
 <li>opt: App性能优化等其他不显性优化</li>
 <li>fix: 修复Fever Api没有默认分组时无法同步的问题</li>
-</ul>]]></content:encoded>
-    </item>
-    <item>
-      <title>1.5.4 (2024.02.06)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.5.4</guid>
-      <pubDate>Tue, 06 Feb 2024 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p>🥰当前版本变化:</p>
-<ul>
-<li>feature: 增加订阅源一次同步的文章数量限制，避免个别订阅源单次同步大量文章导致时间过长
-<ul>
-<li>设置 -&gt; 通用 -&gt; 同步配置项</li>
-<li>例如: <a href="https://www.buzzing.cc/feed.xml" target="_blank" rel="noreferrer">https://www.buzzing.cc/feed.xml</a></li>
-</ul>
-</li>
-<li>opt: 优化订阅源图标的获取</li>
-<li>opt: 优化文章阅读页的性能</li>
-<li>opt: 其他不显性的优化</li>
-<li>fix: 修复订阅源未读数刷新不及时的问题</li>
-<li>fix: 增加Fever Api的兼容性，修复部分无法更新的问题</li>
-</ul>]]></description>
-      <content:encoded><![CDATA[<p>🥰当前版本变化:</p>
-<ul>
-<li>feature: 增加订阅源一次同步的文章数量限制，避免个别订阅源单次同步大量文章导致时间过长
-<ul>
-<li>设置 -&gt; 通用 -&gt; 同步配置项</li>
-<li>例如: <a href="https://www.buzzing.cc/feed.xml" target="_blank" rel="noreferrer">https://www.buzzing.cc/feed.xml</a></li>
-</ul>
-</li>
-<li>opt: 优化订阅源图标的获取</li>
-<li>opt: 优化文章阅读页的性能</li>
-<li>opt: 其他不显性的优化</li>
-<li>fix: 修复订阅源未读数刷新不及时的问题</li>
-<li>fix: 增加Fever Api的兼容性，修复部分无法更新的问题</li>
 </ul>]]></content:encoded>
     </item>
   </channel>
