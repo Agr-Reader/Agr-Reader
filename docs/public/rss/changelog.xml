@@ -5,8 +5,30 @@
     <link>https://agrreader.com/</link>
     <description>Agr Reader release notes and updates.</description>
     <language>en-US</language>
-    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://www.agrreader.com/rss/changelog.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2.0.5 (2026.12.24)</title>
+      <link>https://www.agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#2.0.5</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<ul>
+<li>Added a lifetime purchase option on Google Play with improved plan selection and restore flow</li>
+<li>Redesigned Add Subscription with segmented tabs, OPML preview import, and Pro RSSHub acceleration</li>
+<li>Rebuilt the home screen widget to keep scroll position after opening articles and dim read items in place</li>
+<li>Upgraded the mark-as-read button with a swipe-up menu, time-based cleanup, and a new Sync Highlights panel</li>
+<li>Moved Sync Highlights to a top-bar icon and collapsible bottom sheet so you can keep browsing while highlights generate.</li>
+<li>Fixed the missing back button in the top bar on the Unread screen.</li>
+</ul>]]></description>
+      <content:encoded><![CDATA[<ul>
+<li>Added a lifetime purchase option on Google Play with improved plan selection and restore flow</li>
+<li>Redesigned Add Subscription with segmented tabs, OPML preview import, and Pro RSSHub acceleration</li>
+<li>Rebuilt the home screen widget to keep scroll position after opening articles and dim read items in place</li>
+<li>Upgraded the mark-as-read button with a swipe-up menu, time-based cleanup, and a new Sync Highlights panel</li>
+<li>Moved Sync Highlights to a top-bar icon and collapsible bottom sheet so you can keep browsing while highlights generate.</li>
+<li>Fixed the missing back button in the top bar on the Unread screen.</li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>2.0.4 (2026.11.29)</title>
       <link>https://www.agrreader.com/rss/changelog.xml</link>
@@ -1237,34 +1259,6 @@
 <ul>
 <li>opt: 翻译功能提示文案优化</li>
 <li>fix: 修复标记已读失效的问题</li>
-</ul>]]></content:encoded>
-    </item>
-    <item>
-      <title>1.6.0 (2024.02.24)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.6.0</guid>
-      <pubDate>Sat, 24 Feb 2024 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p>🥰当前版本变化:</p>
-<ul>
-<li>feature: 现在可以对指定的订阅源设置中打开翻译功能以支持文章列表的标题翻译（文章列表标题翻译功能仅限Pro版）</li>
-<li>feature: 支持文章内嵌网页翻译（Beta）</li>
-<li>feature: 增加文章列表以时间倒序排列</li>
-<li>feature: 新增阅读页面横向滑动切换上一篇、下一篇功能，原底部按钮切换上、下文章已移除</li>
-<li>feature：文章列表增加上次当前阅读文章高亮提示，并跟随阅读页面横滑滚动</li>
-<li>opt: 阅读页图片预览体验优化，优化手势操作，增加点击图片退出预览</li>
-<li>opt: App性能优化等其他不显性优化</li>
-<li>fix: 修复Fever Api没有默认分组时无法同步的问题</li>
-</ul>]]></description>
-      <content:encoded><![CDATA[<p>🥰当前版本变化:</p>
-<ul>
-<li>feature: 现在可以对指定的订阅源设置中打开翻译功能以支持文章列表的标题翻译（文章列表标题翻译功能仅限Pro版）</li>
-<li>feature: 支持文章内嵌网页翻译（Beta）</li>
-<li>feature: 增加文章列表以时间倒序排列</li>
-<li>feature: 新增阅读页面横向滑动切换上一篇、下一篇功能，原底部按钮切换上、下文章已移除</li>
-<li>feature：文章列表增加上次当前阅读文章高亮提示，并跟随阅读页面横滑滚动</li>
-<li>opt: 阅读页图片预览体验优化，优化手势操作，增加点击图片退出预览</li>
-<li>opt: App性能优化等其他不显性优化</li>
-<li>fix: 修复Fever Api没有默认分组时无法同步的问题</li>
 </ul>]]></content:encoded>
     </item>
   </channel>

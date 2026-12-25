@@ -1,6 +1,14 @@
 
 Changelog RSS：https://www.agrreader.com/rss/changelog.xml
 
+## 2.0.5(2026.12.24)
+- Added a lifetime purchase option on Google Play with improved plan selection and restore flow
+- Redesigned Add Subscription with segmented tabs, OPML preview import, and Pro RSSHub acceleration
+- Rebuilt the home screen widget to keep scroll position after opening articles and dim read items in place
+- Upgraded the mark-as-read button with a swipe-up menu, time-based cleanup, and a new Sync Highlights panel
+- Moved Sync Highlights to a top-bar icon and collapsible bottom sheet so you can keep browsing while highlights generate.
+- Fixed the missing back button in the top bar on the Unread screen.
+
 ## 2.0.4(2026.11.29)
 - Added AI model fetching, autocomplete, and dropdown selection in AI Settings.
 - Redesigned the Pro page with categorized feature cards and a cleaner account status bar.
