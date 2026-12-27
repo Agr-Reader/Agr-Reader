@@ -1,7 +1,7 @@
 
 Changelog RSS：https://www.agrreader.com/rss/changelog.xml
 
-## 2.0.5(2026.12.24)
+## 2.0.7(2026.12.24)
 - Added a lifetime purchase option on Google Play with improved plan selection and restore flow
 - Redesigned Add Subscription with segmented tabs, OPML preview import, and Pro RSSHub acceleration
 - Rebuilt the home screen widget to keep scroll position after opening articles and dim read items in place

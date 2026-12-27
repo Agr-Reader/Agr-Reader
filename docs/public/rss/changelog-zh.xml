@@ -8,9 +8,9 @@
     <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://www.agrreader.com/rss/changelog-zh.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>2.0.5 (2026.12.24)</title>
+      <title>2.0.7 (2026.12.24)</title>
       <link>https://www.agrreader.com/rss/changelog-zh.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog-zh.xml#2.0.5</guid>
+      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog-zh.xml#2.0.7</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>全新分段式添加订阅页，支持在线/本地 OPML 分组预览导入与 Pro RSSHub 节点加速</li>

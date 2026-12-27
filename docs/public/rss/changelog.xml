@@ -8,9 +8,9 @@
     <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://www.agrreader.com/rss/changelog.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>2.0.5 (2026.12.24)</title>
+      <title>2.0.7 (2026.12.24)</title>
       <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#2.0.5</guid>
+      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#2.0.7</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>Added a lifetime purchase option on Google Play with improved plan selection and restore flow</li>
