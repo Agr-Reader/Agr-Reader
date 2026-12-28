@@ -5,7 +5,7 @@
   },
   "scripts": {
     "rss:build": "node scripts/generate-changelog-rss.mjs",
-    "docs:dev": "npm run rss:build && vitepress dev docs",
+    "docs:dev": "npm run rss:build && vitepress dev docs --host",
     "docs:build": "npm run rss:build && vitepress build docs",
     "docs:preview": "vitepress preview docs"
   }

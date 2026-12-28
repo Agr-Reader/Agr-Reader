@@ -6,6 +6,7 @@ import mediumZoom from "medium-zoom";
 import "./custom.css";
 import RssHubCard from "./components/RssHubCard.vue";
 import CustomHome from "./components/CustomHome.vue";
+import ContactPage from "./components/ContactPage.vue";
 
 export default {
   extends: DefaultTheme,
@@ -28,5 +29,6 @@ export default {
   enhanceApp({ app }) {
     app.component("RssHubCard", RssHubCard);
     app.component("CustomHome", CustomHome);
+    app.component("ContactPage", ContactPage);
   },
 };

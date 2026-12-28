@@ -26,6 +26,13 @@ const softwareAppSchema = {
     '@type': 'Person',
     name: 'Lowae',
     url: 'https://github.com/Lowae'
+  },
+  email: 'support@agrreader.com',
+  contactPoint: {
+    '@type': 'ContactPoint',
+    contactType: 'customer support',
+    email: 'support@agrreader.com',
+    url: `${HOSTNAME}/contact`
   }
 }
 
@@ -95,7 +102,8 @@ export default defineConfig({
           { text: 'Articles', link: '/articles/index' },
           { text: 'Navigation', link: '/navigation/index' },
           { text: 'Changelog', link: '/changelog/index' },
-          { text: 'Privacy', link: '/privacy' }
+          { text: 'Privacy', link: '/privacy' },
+          { text: 'Contact', link: '/contact' }
         ],
 
         sidebar: {
@@ -131,7 +139,7 @@ export default defineConfig({
           }
         ],
         footer: {
-          message: 'Made with ❤️ by Lowae.',
+          message: '<a href="/contact">Contact</a> · <a href="/privacy">Privacy</a><br>Made with ❤️ by Lowae.',
           copyright: 'Copyright © 2024-present Lowae'
         },
         search: {
@@ -154,7 +162,8 @@ export default defineConfig({
           { text: '文章', link: '/zh/articles/index' },
           { text: '导航', link: '/zh/navigation/index' },
           { text: '更新日志', link: '/zh/changelog/index' },
-          { text: '隐私政策', link: '/zh/privacy' }
+          { text: '隐私政策', link: '/zh/privacy' },
+          { text: '联系我们', link: '/zh/contact' }
         ],
 
         sidebar: {
@@ -192,7 +201,7 @@ export default defineConfig({
           }
         ],
         footer: {
-          message: 'Made with ❤️ by Lowae.',
+          message: '<a href="/zh/contact">联系我们</a> · <a href="/zh/privacy">隐私政策</a><br>Made with ❤️ by Lowae.',
           copyright: 'Copyright © 2024-present Lowae'
         },
         search: {

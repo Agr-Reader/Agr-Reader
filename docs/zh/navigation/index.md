@@ -6,7 +6,7 @@
 [https://github.com/Agr-Reader/Agr-Reader/issues](https://github.com/Agr-Reader/Agr-Reader/issues)
 
 ## 联系方式
-Email: Lowae@agrreader.com
+Email: [support@agrreader.com](mailto:support@agrreader.com) · [联系我们](/zh/contact/)
 
 <!-- AgrReader QQ群1(满): [607586011](http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&amp;k=JlYfUDj9TJyDYThTY0uvYb8d7xjtffBt&amp;authKey=HTv2E4fBPQkDxeHQbLAosC7rfSaRE41J7bj10%2F8OFwlyqIg%2FnnqN2pqeL2DLFfID&amp;noverify=0&amp;group_code=607586011)
 
@@ -70,7 +70,7 @@ Agr Reader内有部署自建的RSSHub，目前仅限于App内部订阅使用。�
   - 异星软件空间
   - NASA Image of the Day
 
-<a href="https://www.agrreader.xyz/resources/AgrReader.opml" download="Agr_Reader.opml">AgrReader.OPML 文件下载</a> 通过OPML文件可以一次性批量导入以上RSS源
+<a href="https://agrreader.com/resources/AgrReader.opml" download="Agr_Reader.opml">AgrReader.OPML 文件下载</a> 通过OPML文件可以一次性批量导入以上RSS源
 :::
 
 ## RSS工具

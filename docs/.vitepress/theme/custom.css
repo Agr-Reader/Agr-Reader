@@ -794,3 +794,255 @@
     min-height: 240px;
   }
 }
+
+/* ============================================================
+   联系我们页（ContactPage.vue）
+   ============================================================ */
+.agr-contact {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: clamp(56px, 10vw, 96px) var(--agr-space-3) var(--agr-space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--agr-space-3);
+}
+
+.agr-contact-header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.agr-contact-title {
+  margin: 0;
+  border-top: none;
+  padding-top: 0;
+  font-size: clamp(2rem, 4.5vw, 2.5rem);
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--vp-c-text-1);
+  text-wrap: balance;
+}
+
+.agr-contact-subtitle {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--vp-c-text-2);
+  text-wrap: pretty;
+}
+
+.agr-contact-card {
+  margin-top: var(--agr-space-1);
+  padding: var(--agr-space-4) var(--agr-space-3);
+  border-radius: var(--agr-radius-md);
+  background: var(--agr-card-bg);
+  border: 1px solid rgba(99, 160, 2, 0.32);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+}
+
+.dark .agr-contact-card {
+  border-color: rgba(140, 209, 31, 0.36);
+}
+
+.agr-contact-email-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.agr-contact-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--vp-c-brand-1);
+}
+
+.agr-contact-email {
+  font-size: clamp(1.25rem, 3.2vw, 1.55rem);
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--vp-c-text-1);
+  text-decoration: none;
+  word-break: break-all;
+}
+
+.agr-contact-email:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.agr-contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.agr-contact-btn {
+  min-inline-size: 24px;
+  min-block-size: 40px;
+  padding: 0 18px;
+  border-radius: var(--agr-radius-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.agr-contact-btn-primary {
+  background: var(--vp-c-brand-1);
+  color: #ffffff !important;
+  border: 1px solid transparent;
+}
+
+.agr-contact-btn-primary:hover {
+  opacity: 0.9;
+}
+
+.agr-contact-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.agr-copy-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.agr-copy-btn {
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-1);
+  border: 1px solid var(--vp-c-divider);
+}
+
+.agr-copy-btn:hover {
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1);
+}
+
+.agr-copy-btn .agr-icon-check {
+  display: none;
+}
+
+.agr-copy-btn[data-copied] {
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1);
+}
+
+.agr-copy-btn[data-copied] .agr-icon-copy {
+  display: none;
+}
+
+.agr-copy-btn[data-copied] .agr-icon-check {
+  display: block;
+}
+
+.agr-copy-btn[data-failed] {
+  border-color: #d93025;
+  color: #d93025;
+}
+
+.agr-copy-tip {
+  position: absolute;
+  inset-block-end: calc(100% + 8px);
+  inset-inline-start: 50%;
+  transform: translateX(-50%) translateY(4px);
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+  pointer-events: none;
+  background: var(--vp-c-text-1);
+  color: var(--vp-c-bg);
+  opacity: 0;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.agr-copy-btn[data-copied] + .agr-copy-tip,
+.agr-copy-btn[data-failed] + .agr-copy-tip {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+.agr-contact-btn:focus-visible,
+.agr-contact-email:focus-visible,
+.agr-contact-more-links a:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 2px;
+}
+
+.agr-contact-footer-note {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.82rem;
+  color: var(--vp-c-text-2);
+}
+
+.agr-contact-footer-note p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+.agr-contact-more-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.agr-contact-more-links a {
+  color: var(--vp-c-brand-1);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.agr-contact-more-links a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* 页脚联系/隐私链接样式 */
+.VPFooter .message a {
+  color: var(--vp-c-text-1);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.VPFooter .message a:hover {
+  color: var(--vp-c-brand-1);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .agr-contact-btn,
+  .agr-copy-tip {
+    transition-duration: 0.01ms !important;
+  }
+  .agr-copy-tip {
+    transform: translateX(-50%) !important;
+  }
+}
