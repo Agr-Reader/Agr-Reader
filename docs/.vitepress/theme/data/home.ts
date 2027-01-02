@@ -70,7 +70,7 @@ export const homeData: Record<'root' | 'zh', HomeData> = {
       'A cross-platform AI RSS reader with summaries, bilingual translation, TTS read aloud, and offline full text on Android, iOS, macOS, Windows, and Linux.',
     featuresTitle: 'Why Agr Reader',
     featuresSubtitle:
-      'Built for fast, distraction-free reading with bring-your-own-key AI, zero third-party tracking SDKs, and flexible sync.',
+      'AI summaries, bilingual translation, TTS read aloud, and offline full-text reading — built to sync your way.',
     features: [
       {
         icon: ICON.palette,
@@ -150,7 +150,7 @@ export const homeData: Record<'root' | 'zh', HomeData> = {
       'Google Reader / Fever APIs'
     ],
     screenshotsTitle: 'Screenshots',
-    screenshotsSubtitle: 'One calm, consistent Material You interface across phones, tablets, and desktops.',
+    screenshotsSubtitle: 'One calm, consistent interface across phones, tablets, and desktops.',
     screenshots: [
       { src: '/screenshots/gallery-iphone.webp', alt: 'Agr Reader on iPhone - AI-powered reading experience', caption: 'Agr Reader on iPhone - AI-powered reading experience', kind: 'phone', width: 720, height: 1486 },
       { src: '/screenshots/gallery-android.webp', alt: 'Agr Reader on Android - full article with clean typography', caption: 'Agr Reader on Android - full article with clean typography', kind: 'phone', width: 395, height: 835 },
@@ -169,7 +169,7 @@ export const homeData: Record<'root' | 'zh', HomeData> = {
     heroText: '轻量、功能齐全、AI 驱动',
     heroTagline: '跨平台 AI RSS 阅读器，覆盖 Android、iOS、macOS、Windows 与 Linux，集 AI 摘要、双语翻译、TTS 朗读与离线全文于一体。',
     featuresTitle: '为什么选择 Agr Reader',
-    featuresSubtitle: '无算法干扰、未接入第三方追踪 SDK，支持用户自配 AI API Key 与灵活同步。',
+    featuresSubtitle: 'AI 摘要、双语对照翻译、TTS 朗读与离线全文阅读，按你的方式灵活同步。',
     features: [
       {
         icon: ICON.palette,
@@ -240,7 +240,7 @@ export const homeData: Record<'root' | 'zh', HomeData> = {
       'Google Reader / Fever APIs'
     ],
     screenshotsTitle: '截图',
-    screenshotsSubtitle: '覆盖手机、平板与桌面端的一致 Material You 阅读体验。',
+    screenshotsSubtitle: '覆盖手机、平板与桌面端的一致阅读体验。',
     screenshots: [
       { src: '/screenshots/gallery-iphone.webp', alt: 'Agr Reader iPhone 端 — AI 驱动的阅读体验', caption: 'iPhone 端 — AI 驱动的阅读体验', kind: 'phone', width: 720, height: 1486 },
       { src: '/screenshots/gallery-android.webp', alt: 'Agr Reader Android 端 — 纯净全文排版', caption: 'Android 端 — 纯净全文排版', kind: 'phone', width: 395, height: 835 },

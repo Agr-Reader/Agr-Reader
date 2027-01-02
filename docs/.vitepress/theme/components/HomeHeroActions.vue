@@ -69,8 +69,8 @@ const desktopActions = computed<Action[]>(() => {
       <HeroDownloadButton :text="a.text" :subtitle="a.subtitle" :href="a.href" :theme="a.theme" :icon-svg="a.iconSvg" />
     </div>
   </div>
-  <div style="margin-top: 8px;">
-    <a v-if="localeIndex === 'root'" href="/download" style="text-decoration: underline; margin-right: 12px;">
+  <div style="margin-top: 12px; display: flex; flex-direction: column; gap: 6px; font-size: 0.92rem;">
+    <a v-if="localeIndex === 'root'" href="/download" style="text-decoration: underline;">
       All platforms &amp; direct downloads →
     </a>
     <a href="https://github.com/Agr-Reader/Agr-Reader/releases" style="text-decoration: underline;">
@@ -78,10 +78,8 @@ const desktopActions = computed<Action[]>(() => {
         ? '更多下载方式：Windows（ZIP、MSI）、Linux（DEB、Flatpak）等'
         : 'GitHub Releases (ZIP, MSI, DEB, Flatpak)' }}
     </a>
-    <p v-if="localeIndex === 'root'" style="text-decoration: underline; padding-top: 4px;">
-      <a href="/zh/">
-        Need the China direct APK? Switch to 中文 →
-      </a>
-    </p>
+    <a v-if="localeIndex === 'root'" href="/zh/" style="text-decoration: underline;">
+      Need the China direct APK? Switch to 中文 →
+    </a>
   </div>
 </template>

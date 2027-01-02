@@ -354,14 +354,13 @@
   margin: 0 auto;
   padding: 0 var(--agr-space-3);
 }
-.agr-home h2,
-.agr-home h3 {
+.agr-home :where(h2, h3) {
   margin: 0;
   border-top: none;
   padding-top: 0;
   letter-spacing: -0.01em;
 }
-.agr-home p {
+.agr-home :where(p) {
   margin: 0;
 }
 
