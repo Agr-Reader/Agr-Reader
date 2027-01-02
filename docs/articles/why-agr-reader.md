@@ -1,91 +1,92 @@
+---
+title: "Why Choose Agr Reader"
+description: "How Agr Reader combines AI summaries, bilingual translation, TTS read aloud, offline full-text parsing, and multi-service sync across 5 platforms."
+datePublished: "2026-01-15"
+dateModified: "2027-01-02"
+---
+
 # Why Choose Agr Reader
 
-## 1. Why still use RSS in 2026?
+*By Lowae · Updated 2027-01-02*
+
+## 1. Why still use RSS in 2027?
 
 If you're tired of algorithms deciding what you see, jumping between apps, and saving links you never open—RSS is still the cleanest way to read.
 
-You decide what to follow, how to organize it, and how to save and revisit things—completely on your terms. Agr Reader was built to fix these issues: It helps you follow what you love, so you can read more comfortably and efficiently—and retain what matters.
-
-
+You decide what to follow, how to organize it, and how to save and revisit things—completely on your terms. Agr Reader is a cross-platform AI RSS reader built to bring scattered feeds together into a calm, fast, and sustainable reading flow across **Android, iOS, macOS, Windows, and Linux**.
 
 ## 2. What is Agr Reader?
 
-Agr Reader was made for one thing: to make reading comfortable and genuinely valuable. — it cuts the noise, and smoother reading and organizing.
+Agr Reader is designed to make daily subscription reading comfortable, fast, and genuinely useful—cutting noise while keeping you in full control of your sources and privacy.
 
-It's here to help you:
+It helps you:
 
-- Aggregate scattered sources into one place
-- Restore a clean, distraction-free reading experience
-- Translate and use AI help right inside
-- Support mainstream services, protocols, and self-hosted ecosystems
+- Aggregate scattered blogs, newsletters, and news sites into one chronological inbox
+- Extract clean full text for distraction-free offline reading
+- Summarize, explain, translate, and listen to articles with AI and TTS right inside the app
+- Connect mainstream cloud services, self-hosted servers, and standard RSS APIs—or start locally with no account required
 
-## 3. An RSS reader that looks right: Material You + personalized themes
+## 3. Built for every screen: Material You + adaptive layouts
 
-Since it's an app you'll open every day, it should look great. Great design isn't just extra—it makes using it better.
+Since it's an app you'll open every day, design and speed matter.
 
-- **Material You design language**: clean layout, clear hierarchy, and just the right amount of detail
-- **Customizable themes**: adjust colors and style to match your preferences and aesthetic
+- **Material You design language**: clean layout, clear hierarchy, and dynamic colors that follow your wallpaper and system theme
+- **Customizable themes**: adjust colors, dark mode, and visual style to match your preferences
+- **Cross-platform consistency**: available on Android (Google Play / direct APK), iOS and macOS (App Store), Windows (Microsoft Store / GitHub), and Linux (GitHub Releases)
+- **Tablets, foldables, and widgets**: adaptive dual-pane layouts on large screens plus home screen widgets for quick updates
 
-## 4. More like reading an article: full-text parsing + offline reading
+## 4. Full-text parsing + offline reading + TTS read aloud
 
-Most RSS feeds only give you snippets, forcing you to leave for messy, ad-filled sites. Agr Reader helps you actually stay and finish the article.
+Most RSS feeds only give you snippets, forcing you to leave for messy, ad-filled sites. Agr Reader lets you finish—or listen to—the full article inside the app.
 
-- **Powerful full-text parsing**: cleanly pulling the text you want to making articles easy on the eyes
-- **Offline reading**: keep reading without worry during commutes, trips, or unstable networks
+- **Full-text extraction**: cleanly pulls original article text so you can read without browser clutter
+- **Offline reading**: keep reading during commutes, flights, or unstable networks
+- **Global floating TTS player**: listen to articles anywhere in the app with background media controls and gesture seeking
 
 ## 5. Reading that fits your habits: adjustable styles and actions
 
-We all have our own reading style. Whether you like big text or quick skimming, Agr Reader lets you tweak it exactly how you like.
+Whether you prefer large typography or fast skimming, Agr Reader adapts to how you read.
 
-- **Highly customizable reading styles**: fine-tune font size, weight, line spacing, and more
-- **More natural, configurable actions**: like “mark as read while scrolling” or “mark all as read,” set up the way you like
-- **Home screen widgets**: check updates at a glance without opening the app—so you catch the important stuff
+- **Customizable reading styles**: fine-tune font size, weight, line spacing, and layout
+- **Configurable actions**: mark as read on scroll, swipe-up mark-as-read menu, time-based cleanup, pinned feeds, and keyword title filters
 
-## 6. For long reads and cross-language content: immersive translation + AI assistant
+## 6. AI assistant & immersive bilingual reading
 
-Reading online is tough when there's when there's just too much to read. Agr Reader builds translation and AI right into your flow.—making it easier to understand and to finish.
+Reading across languages or keeping up with dozens of feeds shouldn't feel overwhelming. Agr Reader builds AI and translation directly into your reading flow—and AI features run with **your own API key**, configured directly on-device.
 
-- **Bilingual title view**: translate titles right in the article list for quick comparison
-- **Immersive bilingual body text**: translations blend seamlessly into the article, making reading foreign text feel much easier
-- **Personalized AI assistant**: lets you use custom prompts so you get straight to the point
+- **AI summaries, Sync Highlights & digests**: generate article recaps, browse key topics from freshly synced feeds, create unread digests, and review weekly reports
+- **AI explanations & custom prompts**: clarify selected passages or run reusable prompt workflows (supports providers such as OpenAI GPT, Anthropic Claude, Google Gemini, and DeepSeek)
+- **Bilingual titles & immersive body view**: translate titles in the list and read foreign-language articles seamlessly side by side
 
-## 7. Sync and ecosystem: mainstream services + self-hosting + protocol support
+## 7. Sync and ecosystem: cloud, self-hosted, and local-first
 
-The real strength of RSS is portability. Whether you use a commercial service or self-host, Agr Reader keeps you in control over where your data lives.
+The real strength of RSS is portability. Agr Reader keeps you in control of where your data lives.
 
-- Supports integration with multiple RSS services/protocols
-- Commercial services: The Old Reader, Feedly, Feedbin, Bazqux (support coming later)
-- Self-hosted services: FreshRSS, Miniflux, Tiny Tiny RSS, and more
-- Supported protocols: Google Reader API, Fever API, etc.
-- WebDAV sync: a simpler, safer way to back up and restore your subscription list
+- **Local-first mode**: start immediately on-device with no account required
+- **Cloud services**: Feedly, Inoreader, Feedbin, Folo, The Old Reader, and Bazqux
+- **Self-hosted servers**: FreshRSS, Miniflux, and Tiny Tiny RSS
+- **Standard protocols**: Google Reader API and Fever API
+- **OPML & WebDAV backup**: preview-import online or local OPML groups and back up your setup via WebDAV
 
-## 8. Your own RSSHub: make more content “subscribable”
+## 8. Built-in RSSHub: make more sites subscribable
 
-Not every site provides an RSS feed. To fix the 'no feed available' problem, Agr Reader offers a built-in self-hosted RSSHub (currently only for in-app subscriptions).
+Not every website offers an RSS feed. Agr Reader includes built-in `rsshub://` support and a self-hosted RSSHub instance (currently for in-app subscriptions) to help turn anti-crawling or feedless sites into reliable subscriptions. Pro also includes RSSHub routing acceleration.
 
-The benefits: better scraping and cleaner access for certain sites—and giving you more to follow to your feed list.
+## 9. Free to start, optional Pro
 
-## 9. Quick start: set up your reading flow in 3 steps
+Agr Reader is free to download and use for everyday RSS reading across supported platforms, with optional Pro in-app purchases on supported stores for advanced workflows and acceleration.
+
+## 10. Quick start in 3 steps
 
 ::: tip
-1) Figure out your core 'sources' first
-- Only follow what you’ll actually read: official blogs, product updates, industry news, and authors you genuinely like
+1) Pick your core sources
+- Follow what you actually read: official blogs, release notes, newsletters, and favorite authors.
 
-2) Choose your sync method
-- If you already have a service you like: connect to your existing RSS service/protocol first
-- If you self-host: connect to FreshRSS / Miniflux / Tiny Tiny RSS
-- If you need backup and easy migration: set up WebDAV to back up your subscription list
+2) Choose local, cloud, or self-hosted sync
+- Connect FreshRSS, Miniflux, Tiny Tiny RSS, Feedly, Inoreader, Feedbin, Folo, or import an OPML file.
 
-3) Now, build the habit: finish reading, then remember it
-- Long reads: let the AI assistant summarize the main points
-- Foreign languages: use immersive translation to make it flow better
-- Commutes: use offline reading to make the most of those small chunks of time
+3) Turn saving into finishing
+- Use offline full text on commutes, bilingual translation for foreign feeds, TTS for listening, and custom AI prompts for faster takeaways.
 :::
-
-## 10. Final note: make subscription reading sustainable again
-
-We didn't build Agr Reader to be just another tool. We wanted to make RSS feel fresh and current—more beautiful, easier to digest, and ready for long-form reading.
-
-If you’re trying to “escape” algorithmic feeds, or you want to turn reading from “saving” into “actually finishing,” Agr Reader is a great place to start building a more sustainable reading flow.
 
 Official site: https://agrreader.com/

@@ -1,4 +1,10 @@
-### 微信公共号RSS订阅推荐
+---
+title: "微信公众号 RSS 订阅推荐"
+description: "精选支持 RSS 订阅的优质微信公众号列表，涵盖科普、商业、AI、科技、阅读与文化等领域。"
+---
+
+# 微信公众号 RSS 订阅推荐
+
 来源：[https://www.zmonster.me/](https://www.zmonster.me/)
 
 列表如下：

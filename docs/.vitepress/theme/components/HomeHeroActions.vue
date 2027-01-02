@@ -71,11 +71,13 @@ const desktopActions = computed<Action[]>(() => {
   </div>
   <div style="margin-top: 8px;">
     <a href="https://github.com/Agr-Reader/Agr-Reader/releases" style="text-decoration: underline;">
-      Additional download options: Windows(Zip, Msi), Linux(Deb) and more
+      {{ localeIndex === 'zh'
+        ? '更多下载方式：Windows（ZIP、MSI）、Linux（DEB、Flatpak）等'
+        : 'More downloads: Windows (ZIP, MSI), Linux (DEB, Flatpak) and more' }}
     </a>
     <p v-if="localeIndex === 'root'" style="text-decoration: underline; padding-top: 4px;">
-      <a href="/zh">
-        国内用户可前往此处下载->
+      <a href="/zh/">
+        Need the China direct APK? Switch to 中文 →
       </a>
     </p>
   </div>

@@ -1,4 +1,13 @@
+---
+title: "AI Prompt Pack for RSS Reading"
+description: "Five reusable AI prompt templates for Agr Reader: article summaries, 3-layer scans, topic extraction, social reposts, and hashtag angles."
+datePublished: "2026-01-15"
+dateModified: "2027-01-02"
+---
+
 # Supercharge Your RSS Reading: Agr Reader AI Prompt Pack
+
+*By Lowae · Updated 2027-01-02*
 
 Hey Agr Reader folks 👋
 

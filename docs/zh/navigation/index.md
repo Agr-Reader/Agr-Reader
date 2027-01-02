@@ -1,3 +1,10 @@
+---
+title: "RSS 资源与导航"
+description: "Agr Reader 文档与资源入口：使用教程、自建 RSSHub 实例、精选 RSS 订阅源推荐、OPML 下载与反馈联系方式。"
+---
+
+# RSS 资源与导航
+
 ## 使用教程
 👉[Agr Reader 使用教程](/zh/navigation/how-to-use)
 

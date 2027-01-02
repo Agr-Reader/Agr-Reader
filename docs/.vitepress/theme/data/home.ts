@@ -15,6 +15,9 @@ export interface Screenshot {
   src: string
   alt: string
   caption: string
+  kind?: 'phone' | 'desktop'
+  width?: number
+  height?: number
 }
 
 export interface HomeData {
@@ -22,15 +25,15 @@ export interface HomeData {
   heroText: string
   heroTagline: string
   featuresTitle: string
-  featuresSubtitle: string
+  featuresSubtitle?: string
   features: Feature[]
   syncTitle: string
   syncServices: string[]
   screenshotsTitle: string
-  screenshotsSubtitle: string
+  screenshotsSubtitle?: string
   screenshots: Screenshot[]
   rssHubTitle: string
-  rssHubSubtitle: string
+  rssHubSubtitle?: string
   rssHubBadge: string
   rssHubLinkText: string
   rssHubLinkHref: string
@@ -64,8 +67,10 @@ export const homeData: Record<'root' | 'zh', HomeData> = {
     heroName: 'Agr Reader',
     heroText: 'Lightweight. Full-Featured. AI-Powered.',
     heroTagline:
-      'An elegant, powerful RSS reader for a seamless, personalized reading experience.',
+      'A cross-platform AI RSS reader with summaries, bilingual translation, TTS read aloud, and offline full text on Android, iOS, macOS, Windows, and Linux.',
     featuresTitle: 'Why Agr Reader',
+    featuresSubtitle:
+      'Built for fast, distraction-free reading with bring-your-own-key AI, zero third-party tracking SDKs, and flexible sync.',
     features: [
       {
         icon: ICON.palette,
@@ -85,28 +90,28 @@ export const homeData: Record<'root' | 'zh', HomeData> = {
         icon: ICON.rotate,
         title: 'RSS sync for your setup',
         details:
-          'Sync with the services you already use — Feedly, Feedbin, The Old Reader, Bazqux, FreshRSS, Miniflux, Tiny Tiny RSS, Folo, plus Google Reader and Fever APIs.',
+          'Start locally with no account required, or sync with Feedly, Inoreader, Feedbin, Folo, The Old Reader, Bazqux, FreshRSS, Miniflux, Tiny Tiny RSS, Google Reader, and Fever APIs.',
         tint: 'green'
       },
       {
         icon: ICON.robot,
         title: 'Understand more with AI',
         details:
-          'Custom prompts summarize articles, translate content, and extract key takeaways — turning long reads into share-ready recaps in seconds.',
+          'Use your own API key (OpenAI, Claude, Gemini, DeepSeek, and more) for summaries, Sync Highlights, unread digests, weekly reports, explanations, and custom prompts.',
         tint: 'slate'
       },
       {
         icon: ICON.language,
-        title: 'Built for multilingual reading',
+        title: 'Bilingual reading & TTS read aloud',
         details:
-          'Translated titles and bilingual article views make it easy to follow foreign-language feeds and browse content across regions.',
+          'Translated titles, immersive bilingual views, and a global floating TTS player with background controls make foreign and long-form feeds effortless.',
         tint: 'emerald'
       },
       {
         icon: ICON.display,
-        title: 'Available beyond Android',
+        title: 'Cross-platform on every screen',
         details:
-          'Start on Android and continue on Windows and Linux, with iOS and macOS planned — a consistent experience on every screen.',
+          'Read seamlessly across Android, iOS, macOS, Windows, and Linux — with adaptive dual-pane layouts for tablets, foldables, and desktop monitors.',
         tint: 'lime'
       },
       {
@@ -134,22 +139,24 @@ export const homeData: Record<'root' | 'zh', HomeData> = {
     syncTitle: 'Works with the services you already use',
     syncServices: [
       'Feedly',
+      'Inoreader',
       'Feedbin',
+      'Folo',
       'The Old Reader',
       'Bazqux',
       'FreshRSS',
       'Miniflux',
       'Tiny Tiny RSS',
-      'Folo',
       'Google Reader / Fever APIs'
     ],
     screenshotsTitle: 'Screenshots',
+    screenshotsSubtitle: 'One calm, consistent Material You interface across phones, tablets, and desktops.',
     screenshots: [
-      { src: '/screenshots/gallery-iphone.webp', alt: 'Agr Reader on iPhone - AI-powered reading experience', caption: 'Agr Reader on iPhone - AI-powered reading experience' },
-      { src: '/screenshots/gallery-android.webp', alt: 'Agr Reader on Android - full article with clean typography', caption: 'Agr Reader on Android - full article with clean typography' },
-      { src: '/screenshots/gallery-ipad.webp', alt: 'Agr Reader on iPad - Comprehensive feed management features', caption: 'Agr Reader on iPad - Comprehensive feed management features' },
-      { src: '/screenshots/gallery-macos.webp', alt: 'Agr Reader on macOS - two-column layout with list and article', caption: 'Agr Reader on macOS - two-column layout with list and article' },
-      { src: '/screenshots/gallery-windows.png', alt: 'Agr Reader on Windows - two-column layout with list and article', caption: 'Agr Reader on Windows - two-column layout with list and article' },
+      { src: '/screenshots/gallery-iphone.webp', alt: 'Agr Reader on iPhone - AI-powered reading experience', caption: 'Agr Reader on iPhone - AI-powered reading experience', kind: 'phone', width: 720, height: 1486 },
+      { src: '/screenshots/gallery-android.webp', alt: 'Agr Reader on Android - full article with clean typography', caption: 'Agr Reader on Android - full article with clean typography', kind: 'phone', width: 395, height: 835 },
+      { src: '/screenshots/gallery-ipad.webp', alt: 'Agr Reader on iPad - dual-pane feed management', caption: 'Agr Reader on iPad - dual-pane feed management', kind: 'desktop', width: 1400, height: 1094 },
+      { src: '/screenshots/gallery-macos.webp', alt: 'Agr Reader on macOS - two-column layout with list and article', caption: 'Agr Reader on macOS - two-column layout with list and article', kind: 'desktop', width: 1400, height: 1078 },
+      { src: '/screenshots/gallery-windows.webp', alt: 'Agr Reader on Windows - two-column layout with list and article', caption: 'Agr Reader on Windows - two-column layout with list and article', kind: 'desktop', width: 1272, height: 882 }
     ],
     rssHubTitle: 'RSSHub',
     rssHubBadge: 'Self-Hosted',
@@ -160,8 +167,9 @@ export const homeData: Record<'root' | 'zh', HomeData> = {
   zh: {
     heroName: 'Agr Reader',
     heroText: '轻量、功能齐全、AI 驱动',
-    heroTagline: '优雅而强大的 RSS 阅读器，给你带来无缝且个性化的阅读体验。',
+    heroTagline: '跨平台 AI RSS 阅读器，覆盖 Android、iOS、macOS、Windows 与 Linux，集 AI 摘要、双语翻译、TTS 朗读与离线全文于一体。',
     featuresTitle: '为什么选择 Agr Reader',
+    featuresSubtitle: '无算法干扰、未接入第三方追踪 SDK，支持用户自配 AI API Key 与灵活同步。',
     features: [
       {
         icon: ICON.palette,
@@ -178,25 +186,25 @@ export const homeData: Record<'root' | 'zh', HomeData> = {
       {
         icon: ICON.rotate,
         title: '适配你的 RSS 同步方式',
-        details: '支持与你常用的 RSS 服务同步，包括 Feedly、Feedbin、The Old Reader、Bazqux、FreshRSS、Miniflux、Tiny Tiny RSS、Folo 等。',
+        details: '支持免登录本地使用，也可与 Feedly、Inoreader、Feedbin、Folo、The Old Reader、Bazqux、FreshRSS、Miniflux、Tiny Tiny RSS 等服务同步。',
         tint: 'green'
       },
       {
         icon: ICON.robot,
         title: '用 AI 更快理解内容',
-        details: '使用自定义提示词快速总结文章、翻译内容、提取重点，并将长文转化为适合分享的摘要。',
+        details: '支持自配 API Key（OpenAI、Claude、Gemini、DeepSeek 等），提供摘要、同步焦点、未读摘要、周报、解释与自定义提示词。',
         tint: 'slate'
       },
       {
         icon: ICON.language,
-        title: '为多语言阅读而生',
-        details: '支持标题翻译与双语文章视图，更轻松地阅读外语订阅源、学习语言，并浏览不同地区的内容。',
+        title: '双语沉浸阅读与 TTS 朗读',
+        details: '支持标题翻译、双语对照正文与全局悬浮 TTS 播放器，外语订阅与长文收听同样轻松。',
         tint: 'emerald'
       },
       {
         icon: ICON.display,
-        title: '不止于 Android',
-        details: '从 Android 开始，也可在 Windows 和 Linux 桌面端继续使用；iOS 与 macOS 支持也在规划中。',
+        title: '全平台一致体验',
+        details: '覆盖 Android、iOS、macOS、Windows 与 Linux，并在平板、折叠屏与桌面端提供自适应双栏布局。',
         tint: 'lime'
       },
       {
@@ -221,22 +229,24 @@ export const homeData: Record<'root' | 'zh', HomeData> = {
     syncTitle: '与你常用的服务无缝同步',
     syncServices: [
       'Feedly',
+      'Inoreader',
       'Feedbin',
+      'Folo',
       'The Old Reader',
       'Bazqux',
       'FreshRSS',
       'Miniflux',
       'Tiny Tiny RSS',
-      'Folo',
       'Google Reader / Fever APIs'
     ],
     screenshotsTitle: '截图',
+    screenshotsSubtitle: '覆盖手机、平板与桌面端的一致 Material You 阅读体验。',
     screenshots: [
-      { src: '/screenshots/gallery-iphone.webp', alt: 'Agr Reader on iPhone - AI-powered reading experience', caption: 'Agr Reader on iPhone - AI-powered reading experience' },
-      { src: '/screenshots/gallery-android.webp', alt: 'Agr Reader on Android - full article with clean typography', caption: 'Agr Reader on Android - full article with clean typography' },
-      { src: '/screenshots/gallery-ipad.webp', alt: 'Agr Reader on iPad - Comprehensive feed management features', caption: 'Agr Reader on iPad - Comprehensive feed management features' },
-      { src: '/screenshots/gallery-macos.webp', alt: 'Agr Reader on macOS - two-column layout with list and article', caption: 'Agr Reader on macOS - two-column layout with list and article' },
-      { src: '/screenshots/gallery-windows.png', alt: 'Agr Reader on Windows - two-column layout with list and article', caption: 'Agr Reader on Windows - two-column layout with list and article' },
+      { src: '/screenshots/gallery-iphone.webp', alt: 'Agr Reader iPhone 端 — AI 驱动的阅读体验', caption: 'iPhone 端 — AI 驱动的阅读体验', kind: 'phone', width: 720, height: 1486 },
+      { src: '/screenshots/gallery-android.webp', alt: 'Agr Reader Android 端 — 纯净全文排版', caption: 'Android 端 — 纯净全文排版', kind: 'phone', width: 395, height: 835 },
+      { src: '/screenshots/gallery-ipad.webp', alt: 'Agr Reader iPad 端 — 双栏订阅源管理', caption: 'iPad 端 — 双栏订阅源管理', kind: 'desktop', width: 1400, height: 1094 },
+      { src: '/screenshots/gallery-macos.webp', alt: 'Agr Reader macOS 端 — 双栏列表与正文布局', caption: 'macOS 端 — 双栏列表与正文布局', kind: 'desktop', width: 1400, height: 1078 },
+      { src: '/screenshots/gallery-windows.webp', alt: 'Agr Reader Windows 端 — 双栏列表与正文布局', caption: 'Windows 端 — 双栏列表与正文布局', kind: 'desktop', width: 1272, height: 882 }
     ],
     rssHubTitle: 'RSSHub',
     rssHubBadge: '自建服务',

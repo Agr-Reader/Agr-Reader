@@ -1,44 +1,185 @@
 import { defineConfig } from 'vitepress'
-import { apkUrl } from './version.mjs'
+import { versionName } from './version.mjs'
 
 const HOSTNAME = 'https://agrreader.com'
 const OG_IMAGE = `${HOSTNAME}/screenshots/gallery-macos.webp`
+const GOOGLE_PLAY_URL = 'https://play.google.com/store/apps/details?id=com.lowae.agrreader'
+const APP_STORE_URL = 'https://apps.apple.com/app/agr-reader/id6760940767'
+const MS_STORE_URL = 'https://apps.microsoft.com/detail/9NLQHVGWG5D2'
+const GITHUB_URL = 'https://github.com/Agr-Reader/Agr-Reader'
 
-// 结构化数据：SoftwareApplication
-const softwareAppSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'SoftwareApplication',
-  name: 'Agr Reader',
-  operatingSystem: 'Android, iOS, Windows, macOS, Linux',
-  applicationCategory: 'NewsApplication',
-  offers: {
-    '@type': 'Offer',
-    price: '0',
-    priceCurrency: 'USD'
-  },
-  description: 'Lightweight, full-featured, AI-powered RSS reader supporting Material You, cross-device sync, offline reading, and RSSHub.',
-  screenshot: [
-    `${HOSTNAME}/screenshots/gallery-iphone.webp`,
-    `${HOSTNAME}/screenshots/gallery-android.webp`,
-    `${HOSTNAME}/screenshots/gallery-macos.webp`
-  ],
-  author: {
-    '@type': 'Person',
-    name: 'Lowae',
-    url: 'https://github.com/Lowae'
-  },
-  email: 'support@agrreader.com',
-  contactPoint: {
-    '@type': 'ContactPoint',
-    contactType: 'customer support',
-    email: 'support@agrreader.com',
-    url: `${HOSTNAME}/contact`
+const SAME_AS_LINKS = [
+  GOOGLE_PLAY_URL,
+  APP_STORE_URL,
+  MS_STORE_URL,
+  GITHUB_URL,
+  'https://mastodon.social/@Lowae',
+  'https://bsky.app/profile/lowae.bsky.social',
+  'https://www.producthunt.com/products/agr-reader'
+]
+
+const ZH_ONLY_PATHS = new Set(['navigation/wechat'])
+
+function getCanonicalPaths(relativePath: string) {
+  const isZh = relativePath.startsWith('zh/')
+  const isIndex = relativePath === 'index.md' || relativePath.endsWith('/index.md')
+  const withoutLocale = relativePath.replace(/^zh\//, '')
+
+  let suffix = ''
+  if (isIndex) {
+    const dir = withoutLocale.replace(/(^|\/)index\.md$/, '')
+    suffix = dir ? `/${dir}/` : '/'
+  } else {
+    suffix = `/${withoutLocale.replace(/\.md$/, '')}`
+  }
+
+  const normalizedKey = withoutLocale.replace(/\.md$/, '')
+  const enPath = suffix
+  const zhPath = `/zh${suffix}`
+  const currentPath = isZh ? zhPath : enPath
+  const isZhOnly = isZh && ZH_ONLY_PATHS.has(normalizedKey)
+
+  return { isZh, isIndex, normalizedKey, enPath, zhPath, currentPath, isZhOnly }
+}
+
+function buildHomeGraph(isZh: boolean) {
+  const homeUrl = isZh ? `${HOSTNAME}/zh/` : `${HOSTNAME}/`
+  const contactUrl = isZh ? `${HOSTNAME}/zh/contact/` : `${HOSTNAME}/contact/`
+
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebSite',
+        '@id': `${HOSTNAME}/#website`,
+        name: 'Agr Reader',
+        url: homeUrl,
+        inLanguage: isZh ? 'zh-CN' : 'en',
+        publisher: { '@id': `${HOSTNAME}/#author` }
+      },
+      {
+        '@type': 'Person',
+        '@id': `${HOSTNAME}/#author`,
+        name: 'Lowae',
+        url: 'https://github.com/Lowae',
+        sameAs: [
+          'https://github.com/Lowae',
+          'https://mastodon.social/@Lowae',
+          'https://bsky.app/profile/lowae.bsky.social'
+        ]
+      },
+      {
+        '@type': 'SoftwareApplication',
+        '@id': `${HOSTNAME}/#app`,
+        name: 'Agr Reader',
+        url: homeUrl,
+        inLanguage: isZh ? 'zh-CN' : 'en',
+        softwareVersion: versionName,
+        operatingSystem: 'Android, iOS, macOS, Windows, Linux',
+        applicationCategory: 'NewsApplication',
+        isAccessibleForFree: true,
+        offers: {
+          '@type': 'Offer',
+          price: '0',
+          priceCurrency: 'USD',
+          description: isZh
+            ? '免费下载使用，提供可选 Pro 会员/买断内购权益'
+            : 'Free to download with optional Pro in-app purchases'
+        },
+        description: isZh
+          ? '跨平台 AI 驱动的 RSS 阅读器，支持 Android、iOS、macOS、Windows 与 Linux，提供 AI 摘要、同步焦点、双语沉浸翻译、TTS 朗读、全文离线阅读、WebDAV 与自建 RSSHub。'
+          : 'Cross-platform AI-powered RSS reader for Android, iOS, macOS, Windows, and Linux featuring AI summaries, Sync Highlights, custom prompts, bilingual translation, TTS read aloud, full-text offline reading, WebDAV backup, and RSSHub.',
+        featureList: isZh
+          ? [
+              'AI 文章摘要、同步焦点、未读摘要、AI 周报与自定义 Prompt（用户自配 API Key）',
+              '标题翻译与沉浸式双语对照阅读',
+              '全局悬浮 TTS 朗读播放器',
+              '全文解析与离线阅读',
+              '兼容 Feedly、Inoreader、Feedbin、Folo、The Old Reader、Bazqux、FreshRSS、Miniflux、Tiny Tiny RSS、Google Reader API 与 Fever API',
+              'WebDAV 备份恢复与自建 RSSHub 支持',
+              'Android、iOS、macOS、Windows 与 Linux 跨平台体验'
+            ]
+          : [
+              'AI article summaries, Sync Highlights, unread digests, weekly reports, and custom prompts (bring your own API key)',
+              'Title translation and immersive bilingual article view',
+              'Global floating text-to-speech (TTS) read-aloud player',
+              'Full-text extraction and offline reading',
+              'Sync with Feedly, Inoreader, Feedbin, Folo, The Old Reader, Bazqux, FreshRSS, Miniflux, Tiny Tiny RSS, Google Reader API, and Fever API',
+              'WebDAV backup and restore, OPML import, and built-in RSSHub support',
+              'Cross-platform apps for Android, iOS, macOS, Windows, and Linux'
+            ],
+        image: OG_IMAGE,
+        screenshot: [
+          `${HOSTNAME}/screenshots/gallery-iphone.webp`,
+          `${HOSTNAME}/screenshots/gallery-android.webp`,
+          `${HOSTNAME}/screenshots/gallery-ipad.webp`,
+          `${HOSTNAME}/screenshots/gallery-macos.webp`
+        ],
+        downloadUrl: GOOGLE_PLAY_URL,
+        installUrl: [GOOGLE_PLAY_URL, APP_STORE_URL, MS_STORE_URL],
+        sameAs: SAME_AS_LINKS,
+        author: { '@id': `${HOSTNAME}/#author` },
+        email: 'support@agrreader.com',
+        contactPoint: {
+          '@type': 'ContactPoint',
+          contactType: 'customer support',
+          email: 'support@agrreader.com',
+          url: contactUrl
+        }
+      }
+    ]
+  }
+}
+
+function buildBreadcrumbSchema(isZh: boolean, currentPath: string, title: string) {
+  const homeUrl = isZh ? `${HOSTNAME}/zh/` : `${HOSTNAME}/`
+  const items: Array<{ '@type': string; position: number; name: string; item: string }> = [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: isZh ? '主页' : 'Home',
+      item: homeUrl
+    }
+  ]
+
+  const clean = currentPath.replace(/^\/zh/, '').replace(/^\/|\/$/g, '')
+  const segments = clean ? clean.split('/') : []
+
+  if (segments.length >= 2) {
+    const section = segments[0]
+    const sectionLabels: Record<string, { en: string; zh: string }> = {
+      articles: { en: 'Articles', zh: '文章' },
+      navigation: { en: 'Navigation', zh: '导航' }
+    }
+    const label = sectionLabels[section]
+    if (label) {
+      items.push({
+        '@type': 'ListItem',
+        position: 2,
+        name: isZh ? label.zh : label.en,
+        item: isZh ? `${HOSTNAME}/zh/${section}/` : `${HOSTNAME}/${section}/`
+      })
+    }
+  }
+
+  items.push({
+    '@type': 'ListItem',
+    position: items.length + 1,
+    name: title,
+    item: `${HOSTNAME}${currentPath}`
+  })
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: items
   }
 }
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   cleanUrls: true,
+  lastUpdated: true,
   head: [
     ['link', { rel: 'icon', href: '/logo.png' }],
     ['link', { rel: 'alternate', type: 'application/rss+xml', title: 'Agr Reader Changelog (EN)', href: '/rss/changelog.xml' }],
@@ -47,42 +188,93 @@ export default defineConfig({
     ['meta', { property: 'og:site_name', content: 'Agr Reader' }],
     ['meta', { property: 'og:image', content: OG_IMAGE }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
-    ['meta', { name: 'twitter:image', content: OG_IMAGE }],
+    ['meta', { name: 'twitter:image', content: OG_IMAGE }]
   ],
   transformHead({ pageData }) {
-    const rawPath = pageData.relativePath.replace(/\.md$/, '').replace(/\/index$/, '')
-    const isZh = pageData.relativePath.startsWith('zh/')
-    const strippedPath = rawPath.replace(/^zh(\/|$)/, '')
-
-    // 规范化 URL 路径，使之与 cleanUrls: true 及 sitemap.xml 严格对齐
-    let enPath = '/'
-    let zhPath = '/zh/'
-    if (strippedPath && strippedPath !== 'index') {
-      enPath = `/${strippedPath}`
-      zhPath = `/zh/${strippedPath}`
+    if (pageData.isNotFound || pageData.relativePath === '404.md') {
+      return [['meta', { name: 'robots', content: 'noindex' }]]
     }
 
-    const currentCanonical = isZh ? `${HOSTNAME}${zhPath}` : `${HOSTNAME}${enPath}`
+    const { isZh, enPath, zhPath, currentPath, isZhOnly, normalizedKey } = getCanonicalPaths(pageData.relativePath)
+    const currentCanonical = `${HOSTNAME}${currentPath}`
+    const isHome = pageData.relativePath === 'index.md' || pageData.relativePath === 'zh/index.md'
+
+    const resolvedTitle = pageData.frontmatter?.title || pageData.title || 'Agr Reader'
+    const ogTitle = isHome
+      ? resolvedTitle
+      : resolvedTitle.includes('Agr Reader')
+        ? resolvedTitle
+        : `${resolvedTitle} | Agr Reader`
+    const resolvedDescription =
+      pageData.frontmatter?.description ||
+      pageData.description ||
+      (isZh
+        ? 'Agr Reader 是一款跨平台 AI RSS 阅读器，支持 AI 摘要、双语对照翻译、TTS 朗读、全文离线阅读、WebDAV 与自建 RSSHub。'
+        : 'Agr Reader is a cross-platform AI RSS reader for Android, iOS, macOS, Windows, and Linux with summaries, bilingual translation, TTS, and offline reading.')
 
     const head: Array<[string, Record<string, string>]> = [
       ['link', { rel: 'canonical', href: currentCanonical }],
-      ['link', { rel: 'alternate', hreflang: 'en', href: `${HOSTNAME}${enPath}` }],
-      ['link', { rel: 'alternate', hreflang: 'zh', href: `${HOSTNAME}${zhPath}` }],
-      ['link', { rel: 'alternate', hreflang: 'x-default', href: `${HOSTNAME}${enPath}` }],
       ['meta', { property: 'og:url', content: currentCanonical }],
-      ['meta', { property: 'og:title', content: pageData.title ? `${pageData.title} | ${isZh ? '轻量、功能齐全、AI 驱动的 RSS 阅读器' : 'Lightweight. Full-Featured. AI-Powered RSS Reader'}` : 'Agr Reader' }],
-      ['meta', { property: 'og:description', content: pageData.description || (isZh ? 'Agr Reader 是一款轻量、优雅且 AI 驱动的跨平台 RSS 阅读器。' : 'Lightweight, full-featured, AI-powered RSS reader with Material You design.') }],
-      ['meta', { name: 'twitter:title', content: pageData.title ? `${pageData.title} | Agr Reader` : 'Agr Reader' }],
-      ['meta', { name: 'twitter:description', content: pageData.description || (isZh ? 'Agr Reader 是一款轻量、优雅且 AI 驱动的跨平台 RSS 阅读器。' : 'Lightweight, full-featured, AI-powered RSS reader with Material You design.') }],
+      ['meta', { property: 'og:locale', content: isZh ? 'zh_CN' : 'en_US' }],
+      ['meta', { property: 'og:title', content: ogTitle }],
+      ['meta', { property: 'og:description', content: resolvedDescription }],
+      ['meta', { name: 'twitter:title', content: ogTitle }],
+      ['meta', { name: 'twitter:description', content: resolvedDescription }]
     ]
 
-    // 仅在首页注入软件结构化数据
-    if (pageData.relativePath === 'index.md' || pageData.relativePath === 'zh/index.md') {
+    if (!isZhOnly) {
+      head.push(
+        ['link', { rel: 'alternate', hreflang: 'en', href: `${HOSTNAME}${enPath}` }],
+        ['link', { rel: 'alternate', hreflang: 'zh', href: `${HOSTNAME}${zhPath}` }],
+        ['link', { rel: 'alternate', hreflang: 'x-default', href: `${HOSTNAME}${enPath}` }],
+        ['meta', { property: 'og:locale:alternate', content: isZh ? 'en_US' : 'zh_CN' }]
+      )
+    }
+
+    if (isHome) {
       head.push([
         'script',
         { type: 'application/ld+json' },
-        JSON.stringify(softwareAppSchema)
+        JSON.stringify(buildHomeGraph(isZh))
       ])
+    } else {
+      head.push([
+        'script',
+        { type: 'application/ld+json' },
+        JSON.stringify(buildBreadcrumbSchema(isZh, currentPath, resolvedTitle))
+      ])
+
+      const isArticlePage = normalizedKey.startsWith('articles/') && normalizedKey !== 'articles/index'
+      if (isArticlePage) {
+        const lastModIso = pageData.lastUpdated ? new Date(pageData.lastUpdated).toISOString() : undefined
+        const datePublished = pageData.frontmatter?.datePublished || '2026-01-15'
+        const dateModified = pageData.frontmatter?.dateModified || lastModIso?.slice(0, 10) || '2027-01-02'
+        head.push([
+          'script',
+          { type: 'application/ld+json' },
+          JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'Article',
+            headline: resolvedTitle,
+            description: resolvedDescription,
+            inLanguage: isZh ? 'zh-CN' : 'en',
+            mainEntityOfPage: currentCanonical,
+            datePublished,
+            dateModified,
+            image: OG_IMAGE,
+            author: {
+              '@type': 'Person',
+              name: 'Lowae',
+              url: 'https://github.com/Lowae'
+            },
+            publisher: {
+              '@type': 'Person',
+              name: 'Lowae',
+              url: HOSTNAME
+            }
+          })
+        ])
+      }
     }
 
     return head
@@ -91,19 +283,20 @@ export default defineConfig({
     root: {
       label: 'English',
       lang: 'en',
-      title: "Agr Reader",
-      titleTemplate: "Lightweight. Full-Featured. AI-Powered RSS Reader",
-      description: "Agr Reader is an elegant, AI-powered RSS reader with Material You design. Features AI summaries, full-text extraction, offline reading, RSSHub support, and sync across Android, iOS, Windows, macOS, and Linux.",
+      title: 'Agr Reader',
+      titleTemplate: ':title | Agr Reader',
+      description:
+        'Agr Reader is a cross-platform AI RSS reader for Android, iOS, macOS, Windows, and Linux with summaries, bilingual translation, TTS, and offline reading.',
       themeConfig: {
         // https://vitepress.dev/reference/default-theme-config
         logo: '/logo.png',
         nav: [
           { text: 'Home', link: '/' },
-          { text: 'Articles', link: '/articles/index' },
-          { text: 'Navigation', link: '/navigation/index' },
-          { text: 'Changelog', link: '/changelog/index' },
-          { text: 'Privacy', link: '/privacy' },
-          { text: 'Contact', link: '/contact' }
+          { text: 'Articles', link: '/articles/' },
+          { text: 'Navigation', link: '/navigation/' },
+          { text: 'Changelog', link: '/changelog/' },
+          { text: 'Privacy', link: '/privacy/' },
+          { text: 'Contact', link: '/contact/' }
         ],
 
         sidebar: {
@@ -114,7 +307,7 @@ export default defineConfig({
                 { text: 'User Guide', link: '/navigation/how-to-use' },
                 { text: 'RSS Service Integration Guide', link: '/navigation/rss-service' },
                 { text: 'RSS Feed Settings', link: '/navigation/feed-info' },
-                { text: 'Backup Settings', link: '/navigation/webdav' },
+                { text: 'Backup Settings', link: '/navigation/webdav' }
               ]
             }
           ],
@@ -123,13 +316,13 @@ export default defineConfig({
               text: 'Articles',
               items: [
                 { text: 'Why Choose Agr Reader', link: '/articles/why-agr-reader' },
-                { text: 'Supercharge Your RSS Reading: Agr Reader AI Prompt Pack', link: '/articles/ai-prompt' }
+                { text: 'Agr Reader AI Prompt Pack', link: '/articles/ai-prompt' }
               ]
             }
           ]
         },
         socialLinks: [
-          { icon: 'github', link: 'https://github.com/Agr-Reader/Agr-Reader' },
+          { icon: 'github', link: GITHUB_URL },
           { icon: 'mastodon', link: 'https://mastodon.social/@Lowae' },
           {
             icon: {
@@ -139,31 +332,32 @@ export default defineConfig({
           }
         ],
         footer: {
-          message: '<a href="/contact">Contact</a> · <a href="/privacy">Privacy</a><br>Made with ❤️ by Lowae.',
+          message: '<a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a><br>Made with ❤️ by Lowae.',
           copyright: 'Copyright © 2024-present Lowae'
         },
         search: {
           provider: 'local'
         }
-      },
+      }
     },
     zh: {
       label: '简体中文',
-      lang: 'zh', // 可选，将作为 `lang` 属性添加到 `html` 标签中
-      link: '/zh/', // 默认 /fr/ -- 显示在导航栏翻译菜单上，可以是外部的
-      title: "Agr Reader",
-      titleTemplate: "轻量、功能齐全、AI 驱动的 RSS 阅读器",
-      description: "Agr Reader 是一款轻量、优雅且 AI 驱动的跨平台 RSS 阅读器。支持 Material You 动态主题、AI 智能全文总结、双语对照翻译、离线阅读、自建 RSSHub 与各大 RSS 服务无缝同步。",
+      lang: 'zh-CN',
+      link: '/zh/',
+      title: 'Agr Reader',
+      titleTemplate: ':title | Agr Reader',
+      description:
+        'Agr Reader 是一款跨平台 AI RSS 阅读器，支持 Android、iOS、macOS、Windows 与 Linux，提供 AI 摘要、双语对照翻译、TTS 朗读、离线阅读与自建 RSSHub。',
       themeConfig: {
         // https://vitepress.dev/reference/default-theme-config
         logo: '/logo.png',
         nav: [
           { text: '主页', link: '/zh/' },
-          { text: '文章', link: '/zh/articles/index' },
-          { text: '导航', link: '/zh/navigation/index' },
-          { text: '更新日志', link: '/zh/changelog/index' },
-          { text: '隐私政策', link: '/zh/privacy' },
-          { text: '联系我们', link: '/zh/contact' }
+          { text: '文章', link: '/zh/articles/' },
+          { text: '导航', link: '/zh/navigation/' },
+          { text: '更新日志', link: '/zh/changelog/' },
+          { text: '隐私政策', link: '/zh/privacy/' },
+          { text: '联系我们', link: '/zh/contact/' }
         ],
 
         sidebar: {
@@ -176,7 +370,7 @@ export default defineConfig({
                 { text: '订阅源设置', link: '/zh/navigation/feed-info' },
                 { text: '备份设置', link: '/zh/navigation/webdav' },
                 { text: '微信公众号RSS', link: '/zh/navigation/wechat' },
-                { text: '为什么选择Agr Reader', link: '/zh/articles/why-agr-reader' },
+                { text: '为什么选择Agr Reader', link: '/zh/articles/why-agr-reader' }
               ]
             }
           ],
@@ -185,13 +379,13 @@ export default defineConfig({
               text: '文章',
               items: [
                 { text: '为什么选择Agr Reader', link: '/zh/articles/why-agr-reader' },
-                { text: '让你的 RSS 阅读效率起飞：Agr Reader AI Prompt 套装', link: '/zh/articles/ai-prompt' }
+                { text: 'Agr Reader AI Prompt 套装', link: '/zh/articles/ai-prompt' }
               ]
             }
           ]
         },
         socialLinks: [
-          { icon: 'github', link: 'https://github.com/Agr-Reader/Agr-Reader' },
+          { icon: 'github', link: GITHUB_URL },
           { icon: 'mastodon', link: 'https://mastodon.social/@Lowae' },
           {
             icon: {
@@ -201,16 +395,33 @@ export default defineConfig({
           }
         ],
         footer: {
-          message: '<a href="/zh/contact">联系我们</a> · <a href="/zh/privacy">隐私政策</a><br>Made with ❤️ by Lowae.',
+          message: '<a href="/zh/contact/">联系我们</a> · <a href="/zh/privacy/">隐私政策</a><br>Made with ❤️ by Lowae.',
           copyright: 'Copyright © 2024-present Lowae'
         },
         search: {
           provider: 'local'
         }
-      },
+      }
     }
   },
   sitemap: {
-    hostname: 'https://agrreader.com'
+    hostname: HOSTNAME,
+    transformItems(items) {
+      return items.map((item) => {
+        if (!item.links || item.links.length < 2) {
+          return item
+        }
+        const enLink = item.links.find((l) => l.lang === 'en')
+        const normalizedLinks = item.links.map((l) => ({
+          lang: l.lang.startsWith('zh') ? 'zh' : l.lang,
+          url: l.url
+        }))
+        const hasXDefault = normalizedLinks.some((l) => l.lang === 'x-default')
+        if (!hasXDefault && enLink) {
+          normalizedLinks.push({ lang: 'x-default', url: enLink.url })
+        }
+        return { ...item, links: normalizedLinks }
+      })
+    }
   }
 })

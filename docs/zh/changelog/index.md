@@ -1,5 +1,11 @@
+---
+title: "更新日志"
+description: "Agr Reader 在 Android、iOS、macOS、Windows 与 Linux 各平台的版本发布记录与更新日志 RSS 订阅地址。"
+---
 
-RSS订阅地址：https://www.agrreader.com/rss/changelog-zh.xml
+# Agr Reader 更新日志
+
+RSS订阅地址：https://agrreader.com/rss/changelog-zh.xml
 
 ## 2.0.7(2026.12.24)
 - 全新分段式添加订阅页，支持在线/本地 OPML 分组预览导入与 Pro RSSHub 节点加速
@@ -131,7 +137,7 @@ RSS订阅地址：https://www.agrreader.com/rss/changelog-zh.xml
 
 ## 1.13.1(2026.02.29)
 - 新增功能：
-  - 新增 Agr Reader 更新日志作为默认订阅 (https://www.agrreader.com/rss/changelog.xml)
+  - 新增 Agr Reader 更新日志作为默认订阅 (https://agrreader.com/rss/changelog.xml)
 - 改进：
   - 优化了“关于”页面的呈现方式，使应用和版本信息在移动设备上更易于阅读。
   - 优化了内容源控件周围的设置交互，带来更流畅的触控体验。
@@ -280,7 +286,7 @@ RSS订阅地址：https://www.agrreader.com/rss/changelog-zh.xml
 - fix: 修复Api接入证书校验问题
 - refactor: 部分底层逻辑重构以迁移Desktop端
 
-<img src=/images/desktop_screenshot.png width=88% />
+<img src="/images/desktop_screenshot.png" alt="Agr Reader 桌面端布局截图" width="88%" />
 
 ## 1.7.4(2024.06.22)
 - feature: 桌面组件支持列表滚动

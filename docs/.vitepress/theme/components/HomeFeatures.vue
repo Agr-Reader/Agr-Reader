@@ -11,7 +11,7 @@ const data = computed(() => homeData[localeIndex.value === 'zh' ? 'zh' : 'root']
 <template>
   <section class="agr-section">
     <h2 class="agr-section-title">{{ data.featuresTitle }}</h2>
-    <p class="agr-section-subtitle">{{ data.featuresSubtitle }}</p>
+    <p v-if="data.featuresSubtitle" class="agr-section-subtitle">{{ data.featuresSubtitle }}</p>
     <div class="agr-features-grid">
       <FeatureCard
         v-for="f in data.features"

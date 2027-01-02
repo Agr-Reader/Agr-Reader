@@ -1,62 +1,57 @@
-**Privacy Policy**
+---
+title: "隐私政策"
+description: "Agr Reader 隐私政策：本地优先存储、未接入第三方统计或追踪 SDK、AI API 由用户自行配置直连，透明说明数据处理方式。"
+---
 
-Lowae built the AgrReader app as a Free app. This SERVICE is provided by Lowae at no cost and is intended for use as is.
+# 隐私政策
 
-This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
+*生效与更新日期：2027-01-02*
 
-If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.
+**Agr Reader** 是由 Lowae 开发的跨平台 RSS 阅读器，覆盖 Android、iOS、macOS、Windows 与 Linux。应用免费下载使用，并在部分支持平台提供可选的 Pro 内购/会员权益。本政策说明 Agr Reader 如何处理你的信息。
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which are accessible at AgrReader unless otherwise defined in this Privacy Policy.
+## 核心说明
 
-**Information Collection and Use**
+- **未接入第三方 SDK**：Agr Reader 未接入第三方统计、广告或用户追踪 SDK。
+- **本地优先存储**：你的订阅源、文章与阅读偏好默认保存在本地设备中，除非你主动配置外部同步或备份服务。
+- **AI API 由用户自行配置**：请求由你的设备直接发送至你所配置的服务提供商。
+- **不出售个人数据**，也不展示第三方广告。
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information. The information that I request will be retained on your device and is not collected by me in any way.
+## 1. 本地数据与存储
 
-The app does use third-party services that may collect information used to identify you.
+在本地模式下，你的订阅列表、文章缓存、阅读记录与应用设置仅存储在本地设备上；API Key、账号密码等敏感配置会使用平台加密能力保存。开发者不会将上述本地阅读数据上传至任何统计服务器。
 
-Link to the privacy policy of third-party service providers used by the app
+## 2. 第三方 SDK
 
-*   [Google Play Services](https://www.google.com/policies/privacy/)
+Agr Reader **未接入任何第三方统计、广告或追踪 SDK**。
 
-**Log Data**
+## 3. 用户自行配置的 AI API 与翻译服务
 
-I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
+当你使用 AI 摘要、同步焦点、文章解释、未读摘要、周报或自定义 Prompt 功能时，Agr Reader 会将待处理文本由你的设备**直接发送至你自行配置的 AI API 地址与服务商**（使用你自己的 API Key）。相关数据的处理规则请以你所选 AI 服务商（如 OpenAI、Anthropic、Google Gemini、DeepSeek 或自建服务）的隐私政策为准。
 
-**Cookies**
+同样地，当你使用翻译功能时，需要翻译的文本将发送至你选择或配置的翻译服务。
 
-Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
+## 4. 外部 RSS 同步、RSSHub 与 WebDAV 备份
 
-This Service does not use these “cookies” explicitly. However, the app may use third-party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+当你主动接入第三方或自托管服务（如 Feedly、Inoreader、Feedbin、Folo、The Old Reader、Bazqux、FreshRSS、Miniflux、Tiny Tiny RSS、Google Reader/Fever API 或 WebDAV 备份服务器）时，你的设备将直接与这些服务通信以完成订阅同步或备份，数据受对应服务的隐私政策约束。
 
-**Service Providers**
+当你通过内置 RSSHub 实例获取订阅内容时，相关路由请求仅用于拉取并返回你请求的订阅源内容。
 
-I may employ third-party companies and individuals due to the following reasons:
+## 5. 付费与分发平台
 
-*   To facilitate our Service;
-*   To provide the Service on our behalf;
-*   To perform Service-related services; or
-*   To assist us in analyzing how our Service is used.
+可选的 Pro 会员或买断服务由对应的分发/支付平台（如 Google Play、Apple App Store、Microsoft Store 或其他受支持的收款平台）处理。开发者不会获取或保存你的完整银行卡或支付账户信息。
 
-I want to inform users of this Service that these third parties have access to their Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+## 6. 儿童隐私
 
-**Security**
+Agr Reader 不会有意收集 13 岁以下儿童的个人信息。如果你认为儿童通过邮件联系等途径向我们提供了个人信息，请及时联系我们，我们将尽快删除。
 
-I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
+## 7. 第三方链接
 
-**Links to Other Sites**
+应用内文章与本网站可能包含指向第三方网站或订阅源的链接，我们无法控制第三方站点的隐私实践，建议你在访问前查阅对方隐私政策。
 
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+## 8. 隐私政策更新
 
-**Children’s Privacy**
+我们可能会随版本迭代或合规需要更新本隐私政策，更新后的版本将在本页发布并更新生效日期。
 
-These Services do not address anyone under the age of 13. I do not knowingly collect personally identifiable information from children under 13 years of age. In the case I discover that a child under 13 has provided me with personal information, I immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact me so that I will be able to do the necessary actions.
+## 9. 联系我们
 
-**Changes to This Privacy Policy**
-
-I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
-
-This policy is effective as of 2024-02-25
-
-**Contact Us**
-
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at [support@agrreader.com](mailto:support@agrreader.com) or visit our [Contact Us](/zh/contact/) page.
+如对本隐私政策有任何疑问或建议，请发送邮件至 [support@agrreader.com](mailto:support@agrreader.com) 或访问[联系我们](/zh/contact/)页面。

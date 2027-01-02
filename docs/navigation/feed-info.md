@@ -1,3 +1,8 @@
+---
+title: "Feed Source Settings"
+description: "Configure per-feed content mode (summary, full-text parsing, webpage), push notifications, keyword filters, and automatic translation in Agr Reader."
+---
+
 # Feed Source Settings
 Long press on a feed source to enter the feed settings interface, as shown below:
 

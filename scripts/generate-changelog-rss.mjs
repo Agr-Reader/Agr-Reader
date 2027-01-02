@@ -3,7 +3,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { createMarkdownRenderer } from 'vitepress'
 
-const SITE_URL = 'https://www.agrreader.com'
+const SITE_URL = 'https://agrreader.com'
 const MAX_ITEMS = 50
 
 const FEED_CONFIGS = [
@@ -18,7 +18,7 @@ const FEED_CONFIGS = [
     language: 'en-US'
   },
   {
-    siteUrl: "https://agrreader.com/zh",
+    siteUrl: "https://agrreader.com/zh/",
     sourcePath: 'docs/zh/changelog/index.md',
     outputPath: 'docs/public/rss/changelog-zh.xml',
     channelPath: '/rss/changelog-zh.xml',

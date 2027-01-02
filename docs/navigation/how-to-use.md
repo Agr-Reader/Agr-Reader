@@ -1,3 +1,8 @@
+---
+title: "User Guide"
+description: "Quick-start guide to finding valid RSS feed URLs and subscribing to blogs, news sites, and feeds inside Agr Reader."
+---
+
 # Agr Reader User Guide
 
 ## Finding Your Favorite RSS Feeds

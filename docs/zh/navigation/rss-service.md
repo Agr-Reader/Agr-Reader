@@ -1,7 +1,11 @@
+---
+title: "RSS 服务接入教程"
+description: "手把手教你将 FreshRSS、Miniflux、Tiny Tiny RSS、The Old Reader 及 Google Reader / Fever API 服务接入 Agr Reader。"
+---
+
 # RSS服务接入教程
 
 ## [The Old Reader](https://theoldreader.com/)
-> 将在1.7.5版本支持
 
 The Old Reader的接入较为简单。
 ::: tip

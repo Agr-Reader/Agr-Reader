@@ -7,8 +7,6 @@ import DeviceMock from './DeviceMock.vue'
 const { localeIndex } = useData()
 const data = computed(() => homeData[localeIndex.value === 'zh' ? 'zh' : 'root'])
 
-const kindFor = (src: string) => (src.includes('desktop_cover') ? 'desktop' : 'phone')
-
 const scroller = ref<HTMLElement | null>(null)
 const progress = ref(0)
 const canPrev = ref(false)
@@ -52,7 +50,7 @@ onBeforeUnmount(() => {
 <template>
   <section class="agr-section">
     <h2 class="agr-section-title">{{ data.screenshotsTitle }}</h2>
-    <p class="agr-section-subtitle">{{ data.screenshotsSubtitle }}</p>
+    <p v-if="data.screenshotsSubtitle" class="agr-section-subtitle">{{ data.screenshotsSubtitle }}</p>
 
     <div class="agr-gallery-wrap">
       <div ref="scroller" class="agr-gallery agr-gallery-fade">
@@ -62,7 +60,9 @@ onBeforeUnmount(() => {
           :src="s.src"
           :alt="s.alt"
           :caption="s.caption"
-          :kind="kindFor(s.src)"
+          :kind="s.kind ?? 'phone'"
+          :width="s.width"
+          :height="s.height"
         />
       </div>
 

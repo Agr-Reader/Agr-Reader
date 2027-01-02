@@ -1,5 +1,11 @@
+---
+title: "Changelog"
+description: "Release notes and version history for Agr Reader across Android, iOS, macOS, Windows, and Linux, plus an RSS feed for updates."
+---
 
-Changelog RSS：https://www.agrreader.com/rss/changelog.xml
+# Agr Reader Changelog
+
+Changelog RSS：https://agrreader.com/rss/changelog.xml
 
 ## 2.0.7(2026.12.24)
 - Added a lifetime purchase option on Google Play with improved plan selection and restore flow
@@ -30,7 +36,7 @@ Changelog RSS：https://www.agrreader.com/rss/changelog.xml
 - Significantly improved loading performance when opening the reading page.
 - Fixed an issue where feed notifications, pinned status, and keyword filters were reset after syncing (Feedly/Feedbin/Folo/GReader).
 - Lists no longer automatically mark all articles as read when scrolling to the bottom.
-- Improved Fever sync stability and fixed Microsoft Translator not
+- Improved Fever sync stability and fixed Microsoft Translator not working
 
 
 ## 1.18.3(2026.08.07)
@@ -130,7 +136,7 @@ Changelog RSS：https://www.agrreader.com/rss/changelog.xml
 
 ## 1.13.1(2026.02.29)
 - New Features:
-  - Added Agr Reader Changelog as a default subscription (https://www.agrreader.com/rss/changelog.xml)
+  - Added Agr Reader Changelog as a default subscription (https://agrreader.com/rss/changelog.xml)
 - Improvements:
   - Improved the About page presentation to make app and version information easier to read on mobile.
   - Refined settings interaction around content source controls for a smoother touch experience.
@@ -279,7 +285,7 @@ Changelog RSS：https://www.agrreader.com/rss/changelog.xml
 - fix: 修复Api接入证书校验问题
 - refactor: 部分底层逻辑重构以迁移Desktop端
 
-<img src=/images/desktop_screenshot.png width=88% />
+<img src="/images/desktop_screenshot.png" alt="Agr Reader desktop layout screenshot" width="88%" />
 
 ## 1.7.4(2024.06.22)
 - feature: 桌面组件支持列表滚动

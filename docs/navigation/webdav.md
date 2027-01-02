@@ -1,3 +1,8 @@
+---
+title: "OPML & WebDAV Backup Guide"
+description: "Back up and restore your Agr Reader RSS subscriptions locally via OPML export or sync backups to cloud storage using WebDAV."
+---
+
 # Backup Settings
 
 To ensure privacy and data security, Agr Reader does not sync data to the server. Currently, two methods are provided for backing up your data:

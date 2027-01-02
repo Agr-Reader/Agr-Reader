@@ -1,3 +1,8 @@
+---
+title: "RSS Service Setup Guide"
+description: "Step-by-step setup guides to connect FreshRSS, Miniflux, Tiny Tiny RSS, The Old Reader, and Google Reader or Fever APIs to Agr Reader."
+---
+
 # RSS Service Integration Guide
 
 ## [The Old Reader](https://theoldreader.com/)

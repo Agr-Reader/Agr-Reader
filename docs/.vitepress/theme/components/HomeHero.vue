@@ -25,8 +25,24 @@ const data = computed(() => homeData[localeIndex.value === 'zh' ? 'zh' : 'root']
       </div>
       <div class="agr-hero-visual">
         <div class="agr-hero-glow" aria-hidden="true"></div>
-        <DeviceMock class="agr-hero-desktop" src="/screenshots/gallery-macos.webp" alt="Agr Reader on macOS" kind="desktop" />
-        <DeviceMock class="agr-hero-phone" src="/screenshots/gallery-iphone.webp" alt="Agr Reader on iPhone" kind="phone" />
+        <DeviceMock
+          class="agr-hero-desktop"
+          src="/screenshots/gallery-macos.webp"
+          :alt="localeIndex === 'zh' ? 'Agr Reader macOS 桌面端双栏阅读界面' : 'Agr Reader on macOS - dual-pane AI RSS reader'"
+          kind="desktop"
+          :width="1400"
+          :height="1078"
+          eager
+        />
+        <DeviceMock
+          class="agr-hero-phone"
+          src="/screenshots/gallery-iphone.webp"
+          :alt="localeIndex === 'zh' ? 'Agr Reader iPhone 端 AI 阅读体验' : 'Agr Reader on iPhone - AI-powered RSS reading experience'"
+          kind="phone"
+          :width="720"
+          :height="1486"
+          eager
+        />
       </div>
     </div>
   </div>

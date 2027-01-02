@@ -1,4 +1,13 @@
+---
+title: "RSS 阅读 AI Prompt 套装"
+description: "专为 Agr Reader 整理的 5 个可复用 AI Prompt 模板：精炼摘要、三层扫读、关键词与主题提取、社媒转发及话题角度生成。"
+datePublished: "2026-01-15"
+dateModified: "2027-01-02"
+---
+
 # 让你的 RSS 阅读效率起飞：Agr Reader AI Prompt 套装
+
+*作者：Lowae · 更新于 2027-01-02*
 
 嗨，Agr Reader 的朋友们 👋
 

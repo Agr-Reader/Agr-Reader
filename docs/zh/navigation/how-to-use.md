@@ -1,3 +1,8 @@
+---
+title: "使用教程"
+description: "Agr Reader 快速入门教程：如何寻找并验证有效的 RSS 订阅源地址，以及如何在应用内添加和订阅。"
+---
+
 # Agr Reader 使用教程
 
 ## 寻找喜爱的的RSS订阅源

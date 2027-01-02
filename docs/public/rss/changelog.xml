@@ -6,11 +6,11 @@
     <description>Agr Reader release notes and updates.</description>
     <language>en-US</language>
     <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
-    <atom:link href="https://www.agrreader.com/rss/changelog.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://agrreader.com/rss/changelog.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>2.0.7 (2026.12.24)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#2.0.7</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#2.0.7</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>Added a lifetime purchase option on Google Play with improved plan selection and restore flow</li>
@@ -31,8 +31,8 @@
     </item>
     <item>
       <title>2.0.4 (2026.11.29)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#2.0.4</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#2.0.4</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>Added AI model fetching, autocomplete, and dropdown selection in AI Settings.</li>
@@ -49,8 +49,8 @@
     </item>
     <item>
       <title>2.0.3 (2026.10.31)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#2.0.3</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#2.0.3</guid>
       <pubDate>Sat, 31 Oct 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>AI Sync Highlights: Automatically extract key topics from freshly synced articles, with weekly free trial for non-Pro users.</li>
@@ -67,8 +67,8 @@
     </item>
     <item>
       <title>2.0.2 (2026.10.26)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#2.0.2</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#2.0.2</guid>
       <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>Optimized tablet mode to better adapt to various device types, including foldable phones and large-screen devices.</li>
@@ -79,28 +79,28 @@
     </item>
     <item>
       <title>2.0.0 (2026.09.11)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#2.0.0</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#2.0.0</guid>
       <pubDate>Fri, 11 Sep 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>Upgraded text-to-speech to a global floating player, controllable from anywhere in the app, with gesture controls for switching and seeking.</li>
 <li>Significantly improved loading performance when opening the reading page.</li>
 <li>Fixed an issue where feed notifications, pinned status, and keyword filters were reset after syncing (Feedly/Feedbin/Folo/GReader).</li>
 <li>Lists no longer automatically mark all articles as read when scrolling to the bottom.</li>
-<li>Improved Fever sync stability and fixed Microsoft Translator not</li>
+<li>Improved Fever sync stability and fixed Microsoft Translator not working</li>
 </ul>]]></description>
       <content:encoded><![CDATA[<ul>
 <li>Upgraded text-to-speech to a global floating player, controllable from anywhere in the app, with gesture controls for switching and seeking.</li>
 <li>Significantly improved loading performance when opening the reading page.</li>
 <li>Fixed an issue where feed notifications, pinned status, and keyword filters were reset after syncing (Feedly/Feedbin/Folo/GReader).</li>
 <li>Lists no longer automatically mark all articles as read when scrolling to the bottom.</li>
-<li>Improved Fever sync stability and fixed Microsoft Translator not</li>
+<li>Improved Fever sync stability and fixed Microsoft Translator not working</li>
 </ul>]]></content:encoded>
     </item>
     <item>
       <title>1.18.3 (2026.08.07)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.18.3</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.18.3</guid>
       <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>Added AI unread digests for subscriptions, groups, and feeds, with key takeaways, themes, recommended reading, and source citations</li>
@@ -117,8 +117,8 @@
     </item>
     <item>
       <title>1.18.2 (2026.06.02)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.18.2</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.18.2</guid>
       <pubDate>Tue, 02 Jun 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>New Features:
@@ -163,8 +163,8 @@
     </item>
     <item>
       <title>1.18.1 (2026.05.08)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.18.1</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.18.1</guid>
       <pubDate>Fri, 08 May 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>Added predictive back gesture support for smoother navigation</li>
@@ -179,8 +179,8 @@
     </item>
     <item>
       <title>1.18.0 (2026.04.23)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.18.0</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.18.0</guid>
       <pubDate>Thu, 23 Apr 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>Keyword Search for Feeds: Added the ability to search by keywords when adding new subscription sources.</li>
@@ -213,8 +213,8 @@
     </item>
     <item>
       <title>1.17.1 (2026.04.15)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.17.1</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.17.1</guid>
       <pubDate>Wed, 15 Apr 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>Fix the issue where the AI summary fails when the full text has not been retrieved.</li>
@@ -225,8 +225,8 @@
     </item>
     <item>
       <title>1.17.0 (2026.04.13)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.17.0</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.17.0</guid>
       <pubDate>Mon, 13 Apr 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>New Features:
@@ -273,8 +273,8 @@
     </item>
     <item>
       <title>1.16.2 (2026.03.30)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.16.2</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.16.2</guid>
       <pubDate>Mon, 30 Mar 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>New
@@ -323,8 +323,8 @@
     </item>
     <item>
       <title>1.16.0 (2026.03.23)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.16.0</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.16.0</guid>
       <pubDate>Mon, 23 Mar 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>New features:
@@ -367,8 +367,8 @@
     </item>
     <item>
       <title>1.15.0 (2026.03.15)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.15.0</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.15.0</guid>
       <pubDate>Sun, 15 Mar 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>
@@ -429,8 +429,8 @@
     </item>
     <item>
       <title>1.14.0 (2026.03.09)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.14.0</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.14.0</guid>
       <pubDate>Mon, 09 Mar 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>New Features: Added AI translation, customizable AI prompts, custom model paths, and OPML import from Import &amp; Export settings.</li>
@@ -445,13 +445,13 @@
     </item>
     <item>
       <title>1.13.1 (2026.02.29)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.13.1</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.13.1</guid>
       <pubDate>Sun, 01 Mar 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>New Features:
 <ul>
-<li>Added Agr Reader Changelog as a default subscription (<a href="https://www.agrreader.com/rss/changelog.xml" target="_blank" rel="noreferrer">https://www.agrreader.com/rss/changelog.xml</a>)</li>
+<li>Added Agr Reader Changelog as a default subscription (<a href="https://agrreader.com/rss/changelog.xml" target="_blank" rel="noreferrer">https://agrreader.com/rss/changelog.xml</a>)</li>
 </ul>
 </li>
 <li>Improvements:
@@ -471,7 +471,7 @@
       <content:encoded><![CDATA[<ul>
 <li>New Features:
 <ul>
-<li>Added Agr Reader Changelog as a default subscription (<a href="https://www.agrreader.com/rss/changelog.xml" target="_blank" rel="noreferrer">https://www.agrreader.com/rss/changelog.xml</a>)</li>
+<li>Added Agr Reader Changelog as a default subscription (<a href="https://agrreader.com/rss/changelog.xml" target="_blank" rel="noreferrer">https://agrreader.com/rss/changelog.xml</a>)</li>
 </ul>
 </li>
 <li>Improvements:
@@ -491,8 +491,8 @@
     </item>
     <item>
       <title>1.13.0 (2026.02.24)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.13.0</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.13.0</guid>
       <pubDate>Tue, 24 Feb 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>New Features:
@@ -543,8 +543,8 @@
     </item>
     <item>
       <title>1.12.1 (2026.02.01)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.12.1</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.12.1</guid>
       <pubDate>Sun, 01 Feb 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>Desktop Version Official Launch: Now available on Windows and Linux. macOS support is coming soon.</li>
@@ -573,8 +573,8 @@
     </item>
     <item>
       <title>1.11.2 (2025.12.15)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.11.2</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.11.2</guid>
       <pubDate>Mon, 15 Dec 2025 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>feature: Adapted for Android 16</li>
@@ -587,8 +587,8 @@
     </item>
     <item>
       <title>1.11.1 (2025.12.05)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.11.1</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.11.1</guid>
       <pubDate>Fri, 05 Dec 2025 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>feature: AI feature optimization, new support for more providers, open custom URLs, support custom Prompt</li>
@@ -605,8 +605,8 @@
     </item>
     <item>
       <title>1.10.0 (2025.11.15)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.10.0</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.10.0</guid>
       <pubDate>Sat, 15 Nov 2025 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>feature: Added an account system. Users can now register/log in to bind their Pro membership. By logging in with the same account across multiple devices, the Pro membership will sync automatically. More sync features will be supported in future updates!</li>
@@ -617,8 +617,8 @@
     </item>
     <item>
       <title>1.9.3 (2025.09.07)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.9.3</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.9.3</guid>
       <pubDate>Sun, 07 Sep 2025 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>fix: Fixed issue where FreshRSS could not sync</li>
@@ -629,8 +629,8 @@
     </item>
     <item>
       <title>1.9.2 (2025.08.31)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.9.2</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.9.2</guid>
       <pubDate>Sun, 31 Aug 2025 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>feature: Add scheduled cleanup for unread articles</li>
@@ -645,8 +645,8 @@
     </item>
     <item>
       <title>1.9.1 (2025.08.05)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.9.1</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.9.1</guid>
       <pubDate>Tue, 05 Aug 2025 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>feature: Added a tip on the reading page to switch content sources when no content is displayed</li>
@@ -665,8 +665,8 @@
     </item>
     <item>
       <title>1.9.0 (2025.06.29)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.9.0</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.9.0</guid>
       <pubDate>Sun, 29 Jun 2025 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>feature: Added AI summary feature; set API model via Interaction -&gt; AI Settings; supports OpenAI/Google/Anthropic API</li>
@@ -681,8 +681,8 @@
     </item>
     <item>
       <title>1.8.3 (2025.04.19)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.8.3</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.8.3</guid>
       <pubDate>Sat, 19 Apr 2025 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>feature: Add export all favorite articles feature</li>
@@ -699,8 +699,8 @@
     </item>
     <item>
       <title>1.8.1 (2025.02.11)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.8.1</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.8.1</guid>
       <pubDate>Tue, 11 Feb 2025 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>Feature: Support for custom input color values in theme switching</li>
@@ -719,8 +719,8 @@
     </item>
     <item>
       <title>1.8.0 (2024.12.29)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.8.0</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.8.0</guid>
       <pubDate>Sun, 29 Dec 2024 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>feat: RSSHub Agr Reader self-hosted service is now avaliable: rsshub.agrreader.com</li>
@@ -731,8 +731,8 @@
     </item>
     <item>
       <title>1.7.17 (2024.12.18)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.7.17</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.7.17</guid>
       <pubDate>Wed, 18 Dec 2024 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>fix: Fixed the problem that the unread articles in today's mode could not be opened</li>
@@ -743,8 +743,8 @@
     </item>
     <item>
       <title>1.7.16 (2024.12.9)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.7.16</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.7.16</guid>
       <pubDate>Mon, 09 Dec 2024 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>feature: Added an external browser option for article sources, allowing articles to be opened directly in a custom tab or external browser.</li>
@@ -761,8 +761,8 @@
     </item>
     <item>
       <title>1.7.15 (2024.10.27)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.7.15</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.7.15</guid>
       <pubDate>Sun, 27 Oct 2024 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>feat: Added Japanese language support.</li>
@@ -779,8 +779,8 @@
     </item>
     <item>
       <title>1.7.14 (2024.10.22)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.7.14</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.7.14</guid>
       <pubDate>Tue, 22 Oct 2024 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>feat: Support setting a default initial page (subscription list or article list)</li>
@@ -803,8 +803,8 @@
     </item>
     <item>
       <title>1.7.11 (2024.09.24)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.7.11</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.7.11</guid>
       <pubDate>Tue, 24 Sep 2024 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>opt: Tablet mode adopts a more relaxed strategy, and medium-sized pages are also split-screen.</li>
@@ -819,8 +819,8 @@
     </item>
     <item>
       <title>1.7.10 (2024.09.21)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.7.10</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.7.10</guid>
       <pubDate>Sat, 21 Sep 2024 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>feat: Tablet mode supports adaptive switching</li>
@@ -837,8 +837,8 @@
     </item>
     <item>
       <title>1.7.9 (2024.09.01)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.7.9</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.7.9</guid>
       <pubDate>Sun, 01 Sep 2024 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>feat: 文章列表支持调整标题字号</li>
@@ -853,8 +853,8 @@
     </item>
     <item>
       <title>1.7.8 (2024.08.24)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.7.8</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.7.8</guid>
       <pubDate>Sat, 24 Aug 2024 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>fix: 文章列表标题空格变成+号问题</li>
@@ -877,8 +877,8 @@
     </item>
     <item>
       <title>1.7.7 (2024.08.18)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.7.7</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.7.7</guid>
       <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>feature: 支持Android 14预测性返回特性</li>
@@ -903,8 +903,8 @@
     </item>
     <item>
       <title>1.7.6 (2024.07.22)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.7.6</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.7.6</guid>
       <pubDate>Mon, 22 Jul 2024 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>feature: 新增The Old Reader接入，以及RSS服务接入指南</li>
@@ -915,7 +915,7 @@
 <li>fix: 修复Api接入证书校验问题</li>
 <li>refactor: 部分底层逻辑重构以迁移Desktop端</li>
 </ul>
-<img src=/images/desktop_screenshot.png width=88% />]]></description>
+<img src="/images/desktop_screenshot.png" alt="Agr Reader desktop layout screenshot" width="88%" />]]></description>
       <content:encoded><![CDATA[<ul>
 <li>feature: 新增The Old Reader接入，以及RSS服务接入指南</li>
 <li>feature: 全部已读按钮位置支持自定义</li>
@@ -925,12 +925,12 @@
 <li>fix: 修复Api接入证书校验问题</li>
 <li>refactor: 部分底层逻辑重构以迁移Desktop端</li>
 </ul>
-<img src=/images/desktop_screenshot.png width=88% />]]></content:encoded>
+<img src="/images/desktop_screenshot.png" alt="Agr Reader desktop layout screenshot" width="88%" />]]></content:encoded>
     </item>
     <item>
       <title>1.7.4 (2024.06.22)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.7.4</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.7.4</guid>
       <pubDate>Sat, 22 Jun 2024 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>feature: 桌面组件支持列表滚动</li>
@@ -945,8 +945,8 @@
     </item>
     <item>
       <title>1.7.3 (2024.06.11)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.7.3</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.7.3</guid>
       <pubDate>Tue, 11 Jun 2024 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>feature: 阅读页增加TTS功能</li>
@@ -977,8 +977,8 @@
     </item>
     <item>
       <title>1.7.2 (2024.05.29)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.7.2</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.7.2</guid>
       <pubDate>Wed, 29 May 2024 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>fix: 修复Fever Api同步失败的问题</li>
@@ -993,8 +993,8 @@
     </item>
     <item>
       <title>1.7.0 (2024.05.23)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.7.0</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.7.0</guid>
       <pubDate>Thu, 23 May 2024 00:00:00 GMT</pubDate>
       <description><![CDATA[<ul>
 <li>feature: 在订阅源打开翻译设置后阅读页将自动启用翻译
@@ -1017,8 +1017,8 @@
     </item>
     <item>
       <title>1.6.12 (2024.05.13)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.6.12</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.6.12</guid>
       <pubDate>Mon, 13 May 2024 00:00:00 GMT</pubDate>
       <description><![CDATA[<p>🥰当前版本变化:</p>
 <ul>
@@ -1033,8 +1033,8 @@
     </item>
     <item>
       <title>1.6.10 (2024.05.08)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.6.10</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.6.10</guid>
       <pubDate>Wed, 08 May 2024 00:00:00 GMT</pubDate>
       <description><![CDATA[<p>🥰当前版本变化:</p>
 <ul>
@@ -1055,8 +1055,8 @@
     </item>
     <item>
       <title>1.6.8 (2024.04.28)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.6.8</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.6.8</guid>
       <pubDate>Sun, 28 Apr 2024 00:00:00 GMT</pubDate>
       <description><![CDATA[<p>🥰当前版本变化:</p>
 <ul>
@@ -1085,8 +1085,8 @@
     </item>
     <item>
       <title>1.6.7 (2024.04.21)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.6.7</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.6.7</guid>
       <pubDate>Sun, 21 Apr 2024 00:00:00 GMT</pubDate>
       <description><![CDATA[<p>🥰当前版本变化:</p>
 <ul>
@@ -1121,8 +1121,8 @@
     </item>
     <item>
       <title>1.6.5 (2024.04.06)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.6.5</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.6.5</guid>
       <pubDate>Sat, 06 Apr 2024 00:00:00 GMT</pubDate>
       <description><![CDATA[<p>🥰当前版本变化:</p>
 <ul>
@@ -1165,8 +1165,8 @@
     </item>
     <item>
       <title>1.6.4 (2024.03.23)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.6.4</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.6.4</guid>
       <pubDate>Sat, 23 Mar 2024 00:00:00 GMT</pubDate>
       <description><![CDATA[<p>🥰当前版本变化:</p>
 <ul>
@@ -1211,8 +1211,8 @@
     </item>
     <item>
       <title>1.6.3 (2024.03.11)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.6.3</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.6.3</guid>
       <pubDate>Mon, 11 Mar 2024 00:00:00 GMT</pubDate>
       <description><![CDATA[<p>🥰当前版本变化:</p>
 <ul>
@@ -1247,8 +1247,8 @@
     </item>
     <item>
       <title>1.6.1 (2024.02.28)</title>
-      <link>https://www.agrreader.com/rss/changelog.xml</link>
-      <guid isPermaLink="false">https://www.agrreader.com/rss/changelog.xml#1.6.1</guid>
+      <link>https://agrreader.com/rss/changelog.xml</link>
+      <guid isPermaLink="false">https://agrreader.com/rss/changelog.xml#1.6.1</guid>
       <pubDate>Wed, 28 Feb 2024 00:00:00 GMT</pubDate>
       <description><![CDATA[<p>🥰当前版本变化:</p>
 <ul>
