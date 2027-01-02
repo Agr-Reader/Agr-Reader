@@ -63,7 +63,7 @@ Reading across languages or keeping up with dozens of feeds shouldn't feel overw
 The real strength of RSS is portability. Agr Reader keeps you in control of where your data lives.
 
 - **Local-first mode**: start immediately on-device with no account required
-- **Cloud services**: Feedly, Inoreader, Feedbin, Folo, The Old Reader, and Bazqux
+- **Cloud services**: Feedly, Feedbin, Folo, The Old Reader, and Bazqux
 - **Self-hosted servers**: FreshRSS, Miniflux, and Tiny Tiny RSS
 - **Standard protocols**: Google Reader API and Fever API
 - **OPML & WebDAV backup**: preview-import online or local OPML groups and back up your setup via WebDAV
@@ -83,7 +83,7 @@ Agr Reader is free to download and use for everyday RSS reading across supported
 - Follow what you actually read: official blogs, release notes, newsletters, and favorite authors.
 
 2) Choose local, cloud, or self-hosted sync
-- Connect FreshRSS, Miniflux, Tiny Tiny RSS, Feedly, Inoreader, Feedbin, Folo, or import an OPML file.
+- Connect FreshRSS, Miniflux, Tiny Tiny RSS, Feedly, Feedbin, Folo, or import an OPML file.
 
 3) Turn saving into finishing
 - Use offline full text on commutes, bilingual translation for foreign feeds, TTS for listening, and custom AI prompts for faster takeaways.

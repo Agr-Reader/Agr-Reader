@@ -32,7 +32,7 @@ Agr Reader **未接入任何第三方统计、广告或追踪 SDK**。
 
 ## 4. 外部 RSS 同步、RSSHub 与 WebDAV 备份
 
-当你主动接入第三方或自托管服务（如 Feedly、Inoreader、Feedbin、Folo、The Old Reader、Bazqux、FreshRSS、Miniflux、Tiny Tiny RSS、Google Reader/Fever API 或 WebDAV 备份服务器）时，你的设备将直接与这些服务通信以完成订阅同步或备份，数据受对应服务的隐私政策约束。
+当你主动接入第三方或自托管服务（如 Feedly、Feedbin、Folo、The Old Reader、Bazqux、FreshRSS、Miniflux、Tiny Tiny RSS、Google Reader/Fever API 或 WebDAV 备份服务器）时，你的设备将直接与这些服务通信以完成订阅同步或备份，数据受对应服务的隐私政策约束。
 
 当你通过内置 RSSHub 实例获取订阅内容时，相关路由请求仅用于拉取并返回你请求的订阅源内容。
 

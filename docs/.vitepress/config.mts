@@ -22,6 +22,14 @@ const SAME_AS_LINKS = [
 ]
 
 const ZH_ONLY_PATHS = new Set(['navigation/wechat'])
+const EN_ONLY_PATHS = new Set([
+  'features/ai-rss',
+  'features/bilingual-tts',
+  'download',
+  'integrations/self-hosted',
+  'alternatives/feedly',
+  'alternatives/inoreader'
+])
 
 function getCanonicalPaths(relativePath: string) {
   const isZh = relativePath.startsWith('zh/')
@@ -41,8 +49,9 @@ function getCanonicalPaths(relativePath: string) {
   const zhPath = `/zh${suffix}`
   const currentPath = isZh ? zhPath : enPath
   const isZhOnly = isZh && ZH_ONLY_PATHS.has(normalizedKey)
+  const isEnOnly = !isZh && EN_ONLY_PATHS.has(normalizedKey)
 
-  return { isZh, isIndex, normalizedKey, enPath, zhPath, currentPath, isZhOnly }
+  return { isZh, isIndex, normalizedKey, enPath, zhPath, currentPath, isZhOnly, isEnOnly }
 }
 
 function buildHomeGraph(isZh: boolean) {
@@ -98,18 +107,18 @@ function buildHomeGraph(isZh: boolean) {
               '标题翻译与沉浸式双语对照阅读',
               '全局悬浮 TTS 朗读播放器',
               '全文解析与离线阅读',
-              '兼容 Feedly、Inoreader、Feedbin、Folo、The Old Reader、Bazqux、FreshRSS、Miniflux、Tiny Tiny RSS、Google Reader API 与 Fever API',
-              'WebDAV 备份恢复与自建 RSSHub 支持',
-              'Android、iOS、macOS、Windows 与 Linux 跨平台体验'
+              '11 个同步与本地源：本地模式、Feedly、Feedbin、Folo、The Old Reader、Bazqux、FreshRSS、Miniflux、Tiny Tiny RSS、Google Reader API 与 Fever API',
+              'OPML 分组预览导入、WebDAV 备份恢复与自建 RSSHub 支持',
+              'Android、iOS、macOS、Windows 与 Linux 跨平台体验（无广告，支持买断选项）'
             ]
           : [
               'AI article summaries, Sync Highlights, unread digests, weekly reports, and custom prompts (bring your own API key)',
               'Title translation and immersive bilingual article view',
               'Global floating text-to-speech (TTS) read-aloud player',
               'Full-text extraction and offline reading',
-              'Sync with Feedly, Inoreader, Feedbin, Folo, The Old Reader, Bazqux, FreshRSS, Miniflux, Tiny Tiny RSS, Google Reader API, and Fever API',
-              'WebDAV backup and restore, OPML import, and built-in RSSHub support',
-              'Cross-platform apps for Android, iOS, macOS, Windows, and Linux'
+              '11 active backends: Local mode, Feedly, Feedbin, Folo, The Old Reader, Bazqux, FreshRSS, Miniflux, Tiny Tiny RSS, Google Reader API, and Fever API',
+              'OPML group preview import, WebDAV backup and restore, and self-hosted RSSHub support',
+              'Cross-platform apps for Android, iOS, macOS, Windows, and Linux (no ads, optional lifetime Pro)'
             ],
         image: isZh ? OG_IMAGE_ZH : OG_IMAGE_EN,
         screenshot: [
@@ -150,12 +159,15 @@ function buildBreadcrumbSchema(isZh: boolean, currentPath: string, title: string
 
   if (segments.length >= 2) {
     const section = segments[0]
-    const sectionLabels: Record<string, { en: string; zh: string }> = {
-      articles: { en: 'Articles', zh: '文章' },
-      navigation: { en: 'Navigation', zh: '导航' }
+    const sectionLabels: Record<string, { en: string; zh: string; hasIndex: boolean }> = {
+      articles: { en: 'Articles', zh: '文章', hasIndex: true },
+      navigation: { en: 'Navigation', zh: '导航', hasIndex: true },
+      features: { en: 'Features', zh: '功能', hasIndex: false },
+      integrations: { en: 'Integrations', zh: '集成', hasIndex: false },
+      alternatives: { en: 'Alternatives', zh: '对比与替代', hasIndex: false }
     }
     const label = sectionLabels[section]
-    if (label) {
+    if (label && label.hasIndex) {
       items.push({
         '@type': 'ListItem',
         position: 2,
@@ -196,7 +208,7 @@ export default defineConfig({
       return [['meta', { name: 'robots', content: 'noindex' }]]
     }
 
-    const { isZh, enPath, zhPath, currentPath, isZhOnly, normalizedKey } = getCanonicalPaths(pageData.relativePath)
+    const { isZh, enPath, zhPath, currentPath, isZhOnly, isEnOnly, normalizedKey } = getCanonicalPaths(pageData.relativePath)
     const currentCanonical = `${HOSTNAME}${currentPath}`
     const isHome = pageData.relativePath === 'index.md' || pageData.relativePath === 'zh/index.md'
 
@@ -233,7 +245,7 @@ export default defineConfig({
       ['meta', { name: 'twitter:image:alt', content: ogAlt }]
     ]
 
-    if (!isZhOnly) {
+    if (!isZhOnly && !isEnOnly) {
       head.push(
         ['link', { rel: 'alternate', hreflang: 'en', href: `${HOSTNAME}${enPath}` }],
         ['link', { rel: 'alternate', hreflang: 'zh', href: `${HOSTNAME}${zhPath}` }],
@@ -286,6 +298,25 @@ export default defineConfig({
           })
         ])
       }
+      const faqItems = pageData.frontmatter?.faq
+      if (Array.isArray(faqItems) && faqItems.length > 0) {
+        head.push([
+          'script',
+          { type: 'application/ld+json' },
+          JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: faqItems.map((item: { q: string; a: string }) => ({
+              '@type': 'Question',
+              name: item.q,
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: item.a
+              }
+            }))
+          })
+        ])
+      }
     }
 
     return head
@@ -303,11 +334,25 @@ export default defineConfig({
         logo: '/logo.png',
         nav: [
           { text: 'Home', link: '/' },
+          {
+            text: 'Features',
+            items: [
+              { text: 'AI RSS Reader', link: '/features/ai-rss' },
+              { text: 'Bilingual & TTS', link: '/features/bilingual-tts' },
+              { text: 'Self-Hosted & Sync', link: '/integrations/self-hosted' }
+            ]
+          },
+          {
+            text: 'Compare',
+            items: [
+              { text: 'vs Feedly', link: '/alternatives/feedly' },
+              { text: 'vs Inoreader', link: '/alternatives/inoreader' }
+            ]
+          },
+          { text: 'Download', link: '/download' },
+          { text: 'Guides', link: '/navigation/' },
           { text: 'Articles', link: '/articles/' },
-          { text: 'Navigation', link: '/navigation/' },
-          { text: 'Changelog', link: '/changelog/' },
-          { text: 'Privacy', link: '/privacy/' },
-          { text: 'Contact', link: '/contact/' }
+          { text: 'Changelog', link: '/changelog/' }
         ],
 
         sidebar: {
@@ -319,6 +364,37 @@ export default defineConfig({
                 { text: 'RSS Service Integration Guide', link: '/navigation/rss-service' },
                 { text: 'RSS Feed Settings', link: '/navigation/feed-info' },
                 { text: 'Backup Settings', link: '/navigation/webdav' }
+              ]
+            }
+          ],
+          '/features/': [
+            {
+              text: 'Product',
+              items: [
+                { text: 'AI RSS Reader', link: '/features/ai-rss' },
+                { text: 'Bilingual & TTS', link: '/features/bilingual-tts' },
+                { text: 'Self-Hosted & Sync', link: '/integrations/self-hosted' },
+                { text: 'Download All Platforms', link: '/download' }
+              ]
+            }
+          ],
+          '/integrations/': [
+            {
+              text: 'Ecosystem',
+              items: [
+                { text: '11 Active Backends & Sync', link: '/integrations/self-hosted' },
+                { text: 'RSS Service Setup Guide', link: '/navigation/rss-service' },
+                { text: 'OPML & WebDAV Backup', link: '/navigation/webdav' }
+              ]
+            }
+          ],
+          '/alternatives/': [
+            {
+              text: 'Comparisons',
+              items: [
+                { text: 'Agr Reader vs Feedly', link: '/alternatives/feedly' },
+                { text: 'Agr Reader vs Inoreader', link: '/alternatives/inoreader' },
+                { text: 'Download All Platforms', link: '/download' }
               ]
             }
           ],
@@ -343,7 +419,7 @@ export default defineConfig({
           }
         ],
         footer: {
-          message: '<a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a><br>Made with ❤️ by Lowae.',
+          message: '<a href="/download">Download</a> · <a href="/features/ai-rss">AI RSS</a> · <a href="/integrations/self-hosted">Sync</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a><br>Made with ❤️ by Lowae.',
           copyright: 'Copyright © 2024-present Lowae'
         },
         lastUpdated: {

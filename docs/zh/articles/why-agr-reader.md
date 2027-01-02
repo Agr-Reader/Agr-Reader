@@ -53,7 +53,7 @@ AI 功能采用**用户自行配置 API Key** 的模式，灵活安全。
 ## 7. 同步与生态：商业服务 + 自部署 + 本地优先
 
 - **本地模式**：无需注册账号即可直接开始使用
-- **商业服务**：Feedly、Inoreader、Feedbin、Folo、The Old Reader、Bazqux
+- **商业服务**：Feedly、Feedbin、Folo、The Old Reader、Bazqux
 - **自部署服务**：FreshRSS、Miniflux、Tiny Tiny RSS
 - **兼容协议**：Google Reader API、Fever API
 - **OPML 与 WebDAV 备份**：支持在线/本地 OPML 分组预览导入，以及 WebDAV 备份恢复
@@ -73,7 +73,7 @@ Agr Reader 可在各支持平台免费下载使用日常 RSS 阅读功能；同�
 - 只订你愿意长期关注的博客、产品更新、行业新闻与喜欢的作者
 
 2) 选择本地、商业或自部署同步方式
-- 可直接本地使用，或接入 FreshRSS / Miniflux / Tiny Tiny RSS / Feedly / Inoreader / Feedbin / Folo
+- 可直接本地使用，或接入 FreshRSS / Miniflux / Tiny Tiny RSS / Feedly / Feedbin / Folo
 
 3) 把“收藏”变成“真的看完”
 - 通勤用离线全文或 TTS 朗读，外文用双语沉浸翻译，长文用自定义 AI Prompt 提炼要点

@@ -70,10 +70,13 @@ const desktopActions = computed<Action[]>(() => {
     </div>
   </div>
   <div style="margin-top: 8px;">
+    <a v-if="localeIndex === 'root'" href="/download" style="text-decoration: underline; margin-right: 12px;">
+      All platforms &amp; direct downloads →
+    </a>
     <a href="https://github.com/Agr-Reader/Agr-Reader/releases" style="text-decoration: underline;">
       {{ localeIndex === 'zh'
         ? '更多下载方式：Windows（ZIP、MSI）、Linux（DEB、Flatpak）等'
-        : 'More downloads: Windows (ZIP, MSI), Linux (DEB, Flatpak) and more' }}
+        : 'GitHub Releases (ZIP, MSI, DEB, Flatpak)' }}
     </a>
     <p v-if="localeIndex === 'root'" style="text-decoration: underline; padding-top: 4px;">
       <a href="/zh/">

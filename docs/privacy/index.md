@@ -32,7 +32,7 @@ Similarly, when you use translation features, the text you request to translate 
 
 ## 4. External RSS Sync, RSSHub & WebDAV Backup
 
-If you connect Agr Reader to third-party or self-hosted services—such as Feedly, Inoreader, Feedbin, Folo, The Old Reader, Bazqux, FreshRSS, Miniflux, Tiny Tiny RSS, Google Reader/Fever APIs, or a WebDAV backup server—your device communicates directly with those services to synchronize or back up your subscriptions under their respective privacy policies.
+If you connect Agr Reader to third-party or self-hosted services—such as Feedly, Feedbin, Folo, The Old Reader, Bazqux, FreshRSS, Miniflux, Tiny Tiny RSS, Google Reader/Fever APIs, or a WebDAV backup server—your device communicates directly with those services to synchronize or back up your subscriptions under their respective privacy policies.
 
 If you use the built-in RSSHub instance to fetch feeds, requests to those feed routes pass through that server solely to retrieve and return the requested feed content.
 

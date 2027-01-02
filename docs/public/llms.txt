@@ -1,11 +1,12 @@
 # Agr Reader
 
-> Cross-platform AI-powered RSS reader for Android, iOS, macOS, Windows, and Linux featuring Material You design, bring-your-own-key AI summaries, bilingual immersive translation, global floating TTS read aloud, offline full-text extraction, WebDAV backup, and self-hosted RSSHub support.
+> Cross-platform AI-powered RSS reader for Android, iOS, macOS, Windows, and Linux featuring bring-your-own-key AI summaries, bilingual immersive translation, global floating TTS read aloud, offline full-text extraction, WebDAV backup, and self-hosted RSSHub support.
 
-Agr Reader is free to download and use for everyday RSS reading, with optional Pro in-app purchases on supported stores. No third-party analytics or tracking SDKs are integrated, and AI features use the user's own API key configured directly on-device.
+Agr Reader is free to start with no ads and optional one-time lifetime Pro upgrades on supported stores. No third-party analytics or tracking SDKs are integrated, and AI features use the user's own API key configured directly on-device.
 
 ## Platforms & Downloads
 
+- All platforms hub: https://agrreader.com/download
 - Android (Google Play): https://play.google.com/store/apps/details?id=com.lowae.agrreader
 - iOS & macOS (App Store): https://apps.apple.com/app/agr-reader/id6760940767
 - Windows (Microsoft Store): https://apps.microsoft.com/detail/9NLQHVGWG5D2
@@ -14,25 +15,32 @@ Agr Reader is free to download and use for everyday RSS reading, with optional P
 
 ## Key Features
 
-- **AI Assistant (BYO API Key)**: Article summaries, Sync Highlights, unread digests, weekly reports, selected-text explanations, and custom prompt workflows. Compatible with providers such as OpenAI GPT, Anthropic Claude, Google Gemini, and DeepSeek.
+- **AI Assistant (BYO API Key)**: Article summaries, Sync Highlights, unread digests, weekly reports, selected-text explanations, and custom prompt workflows. Compatible with OpenAI GPT, Anthropic Claude, Google Gemini, DeepSeek, and custom OpenAI-compatible endpoints.
 - **Bilingual Reading**: Translated article titles in feed lists and immersive bilingual body views.
-- **Text-to-Speech (TTS)**: Global floating player with background media controls and gesture seeking.
+- **Text-to-Speech (TTS)**: Global floating player with background media controls and sentence-aligned seeking.
 - **Full-Text & Offline Reading**: Clean full-text extraction with offline caching and customizable typography.
-- **Broad Sync & Backup**: Local-first mode (no account required), Feedly, Inoreader, Feedbin, Folo, The Old Reader, Bazqux, FreshRSS, Miniflux, Tiny Tiny RSS, Google Reader API, Fever API, OPML preview import, and WebDAV backup/restore.
+- **11 Active Sync Backends**: Local mode (no account required), Feedly, Feedbin, Folo, The Old Reader, Bazqux, FreshRSS, Miniflux, Tiny Tiny RSS, Google Reader API, and Fever API. *(Note: Inoreader account sync is not currently built in; migrate via OPML preview.)*
+- **OPML & WebDAV**: Segmented Add Feed with online/local OPML group preview import and WebDAV backup/restore.
 - **Built-in RSSHub**: Native `rsshub://` support and a self-hosted RSSHub instance (in-app subscriptions).
 - **Privacy**: Local-first reading database, zero third-party analytics/tracking SDKs, user-configured AI endpoints.
 
 ## Official Pages
 
 - [Home (EN)](https://agrreader.com/): Product overview and platform downloads.
+- [Download All Platforms](https://agrreader.com/download): Android, iOS, macOS, Windows, and Linux download matrix.
+- [AI RSS Reader](https://agrreader.com/features/ai-rss): BYO-key AI summaries, Sync Highlights, digests, weekly reports, and custom prompts.
+- [Bilingual & TTS Reading](https://agrreader.com/features/bilingual-tts): Side-by-side translation, background TTS, and offline full-text parsing.
+- [Self-Hosted & 11 Sync Backends](https://agrreader.com/integrations/self-hosted): Full compatibility matrix for FreshRSS, Miniflux, Tiny Tiny RSS, cloud services, and APIs.
+- [Agr Reader vs Feedly](https://agrreader.com/alternatives/feedly): Comparison and migration guide for Feedly users.
+- [Agr Reader vs Inoreader](https://agrreader.com/alternatives/inoreader): Comparison and OPML migration guide for Inoreader users.
 - [Home (ZH)](https://agrreader.com/zh/): Chinese overview and direct APK download.
 - [Why Choose Agr Reader](https://agrreader.com/articles/why-agr-reader): Detailed overview of features, AI workflows, and ecosystem compatibility.
 - [AI Prompt Pack](https://agrreader.com/articles/ai-prompt): Five reusable prompt templates for summaries, topic extraction, and sharing.
 - [RSS Resources & Guides](https://agrreader.com/navigation/): Documentation hub, RSSHub details, and OPML source lists.
 - [User Guide](https://agrreader.com/navigation/how-to-use): Quick start for adding RSS feeds.
-- [RSS Service Integration Guide](https://agrreader.com/navigation/rss-service): Setup instructions for FreshRSS, Miniflux, Tiny Tiny RSS, and The Old Reader.
+- [RSS Service Integration Guide](https://agrreader.com/navigation/rss-service): Setup instructions for Local mode, cloud services, FreshRSS, Miniflux, Tiny Tiny RSS, and APIs.
 - [Feed Source Settings](https://agrreader.com/navigation/feed-info): Content modes, notifications, filters, and auto-translation.
-- [OPML & WebDAV Backup Guide](https://agrreader.com/navigation/webdav): Local and WebDAV backup setup.
+- [OPML & WebDAV Backup Guide](https://agrreader.com/navigation/webdav): Local and WebDAV backup setup (Nextcloud, Koofr, Jianguoyun).
 - [Changelog](https://agrreader.com/changelog/): Release history (RSS: https://agrreader.com/rss/changelog.xml).
 - [Privacy Policy](https://agrreader.com/privacy/): Local-first data handling and zero third-party tracking SDKs.
 - [Contact](https://agrreader.com/contact/): Support via support@agrreader.com and GitHub Issues.

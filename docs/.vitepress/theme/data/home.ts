@@ -90,7 +90,7 @@ export const homeData: Record<'root' | 'zh', HomeData> = {
         icon: ICON.rotate,
         title: 'RSS sync for your setup',
         details:
-          'Start locally with no account required, or sync with Feedly, Inoreader, Feedbin, Folo, The Old Reader, Bazqux, FreshRSS, Miniflux, Tiny Tiny RSS, Google Reader, and Fever APIs.',
+          'Start locally with no account required, or sync with Feedly, Feedbin, Folo, The Old Reader, Bazqux, FreshRSS, Miniflux, Tiny Tiny RSS, Google Reader, and Fever APIs.',
         tint: 'green'
       },
       {
@@ -138,8 +138,8 @@ export const homeData: Record<'root' | 'zh', HomeData> = {
     ],
     syncTitle: 'Works with the services you already use',
     syncServices: [
+      'Local Mode',
       'Feedly',
-      'Inoreader',
       'Feedbin',
       'Folo',
       'The Old Reader',
@@ -186,7 +186,7 @@ export const homeData: Record<'root' | 'zh', HomeData> = {
       {
         icon: ICON.rotate,
         title: '适配你的 RSS 同步方式',
-        details: '支持免登录本地使用，也可与 Feedly、Inoreader、Feedbin、Folo、The Old Reader、Bazqux、FreshRSS、Miniflux、Tiny Tiny RSS 等服务同步。',
+        details: '支持免登录本地使用，也可与 Feedly、Feedbin、Folo、The Old Reader、Bazqux、FreshRSS、Miniflux、Tiny Tiny RSS、Google Reader 与 Fever API 同步。',
         tint: 'green'
       },
       {
@@ -228,8 +228,8 @@ export const homeData: Record<'root' | 'zh', HomeData> = {
     ],
     syncTitle: '与你常用的服务无缝同步',
     syncServices: [
+      '本地模式',
       'Feedly',
-      'Inoreader',
       'Feedbin',
       'Folo',
       'The Old Reader',

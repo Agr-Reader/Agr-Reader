@@ -1,6 +1,6 @@
 # Product Marketing Context
 
-**Document version:** v2
+**Document version:** v3
 **Last updated:** 2027-01-02
 
 ## Product Overview
@@ -38,7 +38,7 @@
 - **Bilingual + TTS combo**: Bilingual titles, immersive side-by-side translation, and global floating TTS player
 - **True 5-platform reach**: Android, iOS, macOS, Windows, and Linux with adaptive tablet/foldable dual-pane UI and widgets
 - **Privacy & zero bloat**: Local-first mode, zero third-party analytics/tracking SDKs, direct device-to-provider AI requests
-- **Broad ecosystem compatibility**: 12+ services/protocols (Feedly, Inoreader, Feedbin, Folo, The Old Reader, Bazqux, FreshRSS, Miniflux, Tiny Tiny RSS, Google Reader/Fever APIs, OPML, WebDAV, RSSHub)
+- **11 verified active backends**: Local mode, Feedly, Feedbin, Folo, The Old Reader, Bazqux, FreshRSS, Miniflux, Tiny Tiny RSS, Google Reader API, Fever API *(Inoreader account sync is not built in — use OPML migration)*; plus OPML group preview, WebDAV backup, and self-hosted RSSHub
 
 ## Brand Voice
 **Tone:** Calm, clear, modern, honest, non-hype
@@ -55,7 +55,7 @@
 ## Goals
 **Business goal:** Grow global English organic search visibility and AI search citations/recommendations driving installs across Google Play, App Store, and Microsoft Store.
 **Conversion action:** Store downloads (Google Play / App Store / Microsoft Store / GitHub Releases; China direct APK on `/zh/`).
-**Planned lean landing page matrix (next phase):**
+**Core landing page matrix (live as of 2027-01-02):**
 1. `/features/ai-rss`
 2. `/features/bilingual-tts`
 3. `/download`
@@ -65,5 +65,6 @@
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
+- v3 (2027-01-02) — Corrected active backend count to 11 verified backends (removed unlinked Inoreader sync claim) and marked all 6 EN landing pages live.
 - v2 (2027-01-02) — Adopted `D:\Projects\AgrReaderKMP\store-assets` (Editorial Journal + 07b-terracotta) as the latest visual and copy source of truth.
 - v1 (2027-01-02) — Initial context captured from SEO/GEO/ASO review and confirmed product decisions.

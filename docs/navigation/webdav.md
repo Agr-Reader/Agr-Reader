@@ -16,12 +16,17 @@ Go to Settings -> General -> Export to OPML to export your subscriptions.
 
 
 ## WebDAV Backup
-Many popular cloud storage services support backup using the WebDAV protocol. Here's an example of using [Jianguoyun](https://www.jianguoyun.com/).
+Many self-hosted and cloud storage services support backup using the standard **WebDAV** protocol—including **Nextcloud**, **ownCloud**, **Koofr**, **Fastmail Files**, and **Jianguoyun**.
+
+### Generic WebDAV Setup (Nextcloud / Koofr / Self-Hosted)
+1. Enable or locate your provider's **WebDAV endpoint URL** (for example, `https://cloud.example.com/remote.php/dav/files/USER/` on Nextcloud or `https://app.koofr.net/dav/Koofr` on Koofr).
+2. Generate a dedicated **app password** in your account security settings (recommended over your primary login password).
+3. In Agr Reader, open **Settings → Backup & Restore → WebDAV**, enter your server URL, username, and app password, and run your backup.
 
 ### Jianguoyun WebDAV Usage Guide
-1. Register for a Jianguoyun account.
-2. Click on your username -> Account Information.
-3. Click on Security Options -> Add Application, and follow the prompts.
+1. Register for a [Jianguoyun](https://www.jianguoyun.com/) account.
+2. Click on your username → Account Information.
+3. Click on Security Options → Add Application, and follow the prompts.
 4. Enter the application name and generate an application password, which will be used later.
 5. Configure the settings in Agr Reader by entering the following: server address, account, and application password.
 ![WebDAV Setting](/images/webdav1.png)
