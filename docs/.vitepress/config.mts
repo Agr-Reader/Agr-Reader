@@ -2,7 +2,10 @@ import { defineConfig } from 'vitepress'
 import { versionName } from './version.mjs'
 
 const HOSTNAME = 'https://agrreader.com'
-const OG_IMAGE = `${HOSTNAME}/screenshots/gallery-macos.webp`
+const OG_IMAGE_EN = `${HOSTNAME}/og-cover.png`
+const OG_IMAGE_ZH = `${HOSTNAME}/og-cover-zh.png`
+const OG_ALT_EN = 'Agr Reader - Cross-platform AI RSS reader for Android, iOS, macOS, Windows, and Linux'
+const OG_ALT_ZH = 'Agr Reader - 跨平台 AI RSS 阅读器（Android、iOS、macOS、Windows、Linux）'
 const GOOGLE_PLAY_URL = 'https://play.google.com/store/apps/details?id=com.lowae.agrreader'
 const APP_STORE_URL = 'https://apps.apple.com/app/agr-reader/id6760940767'
 const MS_STORE_URL = 'https://apps.microsoft.com/detail/9NLQHVGWG5D2'
@@ -108,7 +111,7 @@ function buildHomeGraph(isZh: boolean) {
               'WebDAV backup and restore, OPML import, and built-in RSSHub support',
               'Cross-platform apps for Android, iOS, macOS, Windows, and Linux'
             ],
-        image: OG_IMAGE,
+        image: isZh ? OG_IMAGE_ZH : OG_IMAGE_EN,
         screenshot: [
           `${HOSTNAME}/screenshots/gallery-iphone.webp`,
           `${HOSTNAME}/screenshots/gallery-android.webp`,
@@ -186,9 +189,7 @@ export default defineConfig({
     ['link', { rel: 'alternate', type: 'application/rss+xml', title: 'Agr Reader Changelog (ZH)', href: '/rss/changelog-zh.xml' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:site_name', content: 'Agr Reader' }],
-    ['meta', { property: 'og:image', content: OG_IMAGE }],
-    ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
-    ['meta', { name: 'twitter:image', content: OG_IMAGE }]
+    ['meta', { name: 'twitter:card', content: 'summary_large_image' }]
   ],
   transformHead({ pageData }) {
     if (pageData.isNotFound || pageData.relativePath === '404.md') {
@@ -212,14 +213,24 @@ export default defineConfig({
         ? 'Agr Reader 是一款跨平台 AI RSS 阅读器，支持 AI 摘要、双语对照翻译、TTS 朗读、全文离线阅读、WebDAV 与自建 RSSHub。'
         : 'Agr Reader is a cross-platform AI RSS reader for Android, iOS, macOS, Windows, and Linux with summaries, bilingual translation, TTS, and offline reading.')
 
+    const ogImage = isZh ? OG_IMAGE_ZH : OG_IMAGE_EN
+    const ogAlt = isZh ? OG_ALT_ZH : OG_ALT_EN
+
     const head: Array<[string, Record<string, string>]> = [
       ['link', { rel: 'canonical', href: currentCanonical }],
       ['meta', { property: 'og:url', content: currentCanonical }],
       ['meta', { property: 'og:locale', content: isZh ? 'zh_CN' : 'en_US' }],
       ['meta', { property: 'og:title', content: ogTitle }],
       ['meta', { property: 'og:description', content: resolvedDescription }],
+      ['meta', { property: 'og:image', content: ogImage }],
+      ['meta', { property: 'og:image:type', content: 'image/png' }],
+      ['meta', { property: 'og:image:width', content: '1200' }],
+      ['meta', { property: 'og:image:height', content: '630' }],
+      ['meta', { property: 'og:image:alt', content: ogAlt }],
       ['meta', { name: 'twitter:title', content: ogTitle }],
-      ['meta', { name: 'twitter:description', content: resolvedDescription }]
+      ['meta', { name: 'twitter:description', content: resolvedDescription }],
+      ['meta', { name: 'twitter:image', content: ogImage }],
+      ['meta', { name: 'twitter:image:alt', content: ogAlt }]
     ]
 
     if (!isZhOnly) {
@@ -261,7 +272,7 @@ export default defineConfig({
             mainEntityOfPage: currentCanonical,
             datePublished,
             dateModified,
-            image: OG_IMAGE,
+            image: isZh ? OG_IMAGE_ZH : OG_IMAGE_EN,
             author: {
               '@type': 'Person',
               name: 'Lowae',
@@ -335,6 +346,10 @@ export default defineConfig({
           message: '<a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a><br>Made with ❤️ by Lowae.',
           copyright: 'Copyright © 2024-present Lowae'
         },
+        lastUpdated: {
+          text: 'Last updated',
+          formatOptions: { dateStyle: 'medium' }
+        },
         search: {
           provider: 'local'
         }
@@ -397,6 +412,10 @@ export default defineConfig({
         footer: {
           message: '<a href="/zh/contact/">联系我们</a> · <a href="/zh/privacy/">隐私政策</a><br>Made with ❤️ by Lowae.',
           copyright: 'Copyright © 2024-present Lowae'
+        },
+        lastUpdated: {
+          text: '最后更新于',
+          formatOptions: { dateStyle: 'medium' }
         },
         search: {
           provider: 'local'

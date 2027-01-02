@@ -1,6 +1,6 @@
 # Product Marketing Context
 
-**Document version:** v1
+**Document version:** v2
 **Last updated:** 2027-01-02
 
 ## Product Overview
@@ -44,6 +44,7 @@
 **Tone:** Calm, clear, modern, honest, non-hype
 **Style:** Direct, practical, feature-backed; highlight real capabilities without unverified marketing claims
 **Personality:** Minimalist, thoughtful, cross-platform, privacy-respecting
+**Latest visual & copy source of truth:** `D:\Projects\AgrReaderKMP\store-assets` — **Editorial Journal** style + **07b · Terracotta Dot** icon (`#EDE9DE` cotton paper, `#214030` deep pine ink, `#57826B` sage leaf, `#B9633D` terracotta). Note from `store-assets/config.js`: avoid Material 3 copy on iOS, highlight `No Ads` / `BYO Key` / `Optional Lifetime`, and verify active backend list (11 active backends) before claiming unlinked services.
 
 ## Proof Points
 **Verified store baseline (2027-01-02 via ASO Beast, US):**
@@ -64,4 +65,5 @@
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
+- v2 (2027-01-02) — Adopted `D:\Projects\AgrReaderKMP\store-assets` (Editorial Journal + 07b-terracotta) as the latest visual and copy source of truth.
 - v1 (2027-01-02) — Initial context captured from SEO/GEO/ASO review and confirmed product decisions.
